@@ -11,6 +11,12 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as WebsitesForElectriciansRouteImport } from './routes/websites-for-electricians'
+import { Route as WebsitesForLocksmithsRouteImport } from './routes/websites-for-locksmiths'
+import { Route as WebsitesForPlumbersRouteImport } from './routes/websites-for-plumbers'
+import { Route as WebsitesForRoofersRouteImport } from './routes/websites-for-roofers'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +28,110 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WebsitesForElectriciansRoute = WebsitesForElectriciansRouteImport.update({
+  id: '/websites-for-electricians',
+  path: '/websites-for-electricians',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebsitesForLocksmithsRoute = WebsitesForLocksmithsRouteImport.update({
+  id: '/websites-for-locksmiths',
+  path: '/websites-for-locksmiths',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebsitesForPlumbersRoute = WebsitesForPlumbersRouteImport.update({
+  id: '/websites-for-plumbers',
+  path: '/websites-for-plumbers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebsitesForRoofersRoute = WebsitesForRoofersRouteImport.update({
+  id: '/websites-for-roofers',
+  path: '/websites-for-roofers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/privacy': typeof PrivacyRoute
+  '/websites-for-electricians': typeof WebsitesForElectriciansRoute
+  '/websites-for-locksmiths': typeof WebsitesForLocksmithsRoute
+  '/websites-for-plumbers': typeof WebsitesForPlumbersRoute
+  '/websites-for-roofers': typeof WebsitesForRoofersRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog/': typeof BlogIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/privacy': typeof PrivacyRoute
+  '/websites-for-electricians': typeof WebsitesForElectriciansRoute
+  '/websites-for-locksmiths': typeof WebsitesForLocksmithsRoute
+  '/websites-for-plumbers': typeof WebsitesForPlumbersRoute
+  '/websites-for-roofers': typeof WebsitesForRoofersRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog': typeof BlogIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/privacy': typeof PrivacyRoute
+  '/websites-for-electricians': typeof WebsitesForElectriciansRoute
+  '/websites-for-locksmiths': typeof WebsitesForLocksmithsRoute
+  '/websites-for-plumbers': typeof WebsitesForPlumbersRoute
+  '/websites-for-roofers': typeof WebsitesForRoofersRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog/': typeof BlogIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/privacy'
+  fullPaths:
+    | '/'
+    | '/privacy'
+    | '/websites-for-electricians'
+    | '/websites-for-locksmiths'
+    | '/websites-for-plumbers'
+    | '/websites-for-roofers'
+    | '/blog/$slug'
+    | '/blog/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/privacy'
-  id: '__root__' | '/' | '/privacy'
+  to:
+    | '/'
+    | '/privacy'
+    | '/websites-for-electricians'
+    | '/websites-for-locksmiths'
+    | '/websites-for-plumbers'
+    | '/websites-for-roofers'
+    | '/blog/$slug'
+    | '/blog'
+  id:
+    | '__root__'
+    | '/'
+    | '/privacy'
+    | '/websites-for-electricians'
+    | '/websites-for-locksmiths'
+    | '/websites-for-plumbers'
+    | '/websites-for-roofers'
+    | '/blog/$slug'
+    | '/blog/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   PrivacyRoute: typeof PrivacyRoute
+  WebsitesForElectriciansRoute: typeof WebsitesForElectriciansRoute
+  WebsitesForLocksmithsRoute: typeof WebsitesForLocksmithsRoute
+  WebsitesForPlumbersRoute: typeof WebsitesForPlumbersRoute
+  WebsitesForRoofersRoute: typeof WebsitesForRoofersRoute
+  BlogSlugRoute: typeof BlogSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +150,60 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/websites-for-electricians': {
+      id: '/websites-for-electricians'
+      path: '/websites-for-electricians'
+      fullPath: '/websites-for-electricians'
+      preLoaderRoute: typeof WebsitesForElectriciansRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/websites-for-locksmiths': {
+      id: '/websites-for-locksmiths'
+      path: '/websites-for-locksmiths'
+      fullPath: '/websites-for-locksmiths'
+      preLoaderRoute: typeof WebsitesForLocksmithsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/websites-for-plumbers': {
+      id: '/websites-for-plumbers'
+      path: '/websites-for-plumbers'
+      fullPath: '/websites-for-plumbers'
+      preLoaderRoute: typeof WebsitesForPlumbersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/websites-for-roofers': {
+      id: '/websites-for-roofers'
+      path: '/websites-for-roofers'
+      fullPath: '/websites-for-roofers'
+      preLoaderRoute: typeof WebsitesForRoofersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   PrivacyRoute: PrivacyRoute,
+  WebsitesForElectriciansRoute: WebsitesForElectriciansRoute,
+  WebsitesForLocksmithsRoute: WebsitesForLocksmithsRoute,
+  WebsitesForPlumbersRoute: WebsitesForPlumbersRoute,
+  WebsitesForRoofersRoute: WebsitesForRoofersRoute,
+  BlogSlugRoute: BlogSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -15,8 +15,8 @@ import heroLg from "@/assets/hero-1920.webp";
 import heroSm from "@/assets/hero-960.webp";
 import heroXs from "@/assets/hero-640.webp";
 
-const TITLE = "BuildrWeb | Websites, AI Voice Agents & Automations for UK Businesses";
-const DESCRIPTION = "Fast websites, 24/7 AI voice agents and business automations for UK tradespeople and local service businesses. Answer calls, book appointments and follow up.";
+const TITLE = "BuildrWeb | Websites for UK Tradespeople, AI Voice Agents & Automations";
+const DESCRIPTION = "Fast websites from £350 for UK plumbers, electricians, roofers and locksmiths, plus 24/7 AI voice agents and automations that answer calls, book jobs and follow up.";
 const OG = "https://buildrweb.com/og-image.jpg";
 
 export const Route = createFileRoute("/")({

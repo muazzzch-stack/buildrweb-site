@@ -39,6 +39,13 @@ export function Services() {
             </article>
           ))}
         </div>
+        <p className="mt-8 font-mono text-[11px] uppercase tracking-[.12em] text-muted-foreground">
+          Websites for{" "}
+          <a href="/websites-for-plumbers" className="text-primary hover:underline">plumbers</a>,{" "}
+          <a href="/websites-for-electricians" className="text-primary hover:underline">electricians</a>,{" "}
+          <a href="/websites-for-roofers" className="text-primary hover:underline">roofers</a> and{" "}
+          <a href="/websites-for-locksmiths" className="text-primary hover:underline">locksmiths</a>
+        </p>
       </div>
     </section>
   );

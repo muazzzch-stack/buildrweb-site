@@ -10,7 +10,18 @@ export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
     // Static HTML for every route so Netlify (static hosting) serves crawlable markup.
-    pages: [{ path: "/" }, { path: "/privacy" }],
+    pages: [
+      { path: "/" },
+      { path: "/privacy" },
+      { path: "/websites-for-plumbers" },
+      { path: "/websites-for-electricians" },
+      { path: "/websites-for-roofers" },
+      { path: "/websites-for-locksmiths" },
+      { path: "/blog" },
+      { path: "/blog/does-a-plumber-need-a-website" },
+      { path: "/blog/how-much-does-a-roofer-website-cost-uk" },
+      { path: "/blog/google-business-profile-checklist-for-tradespeople" },
+    ],
     prerender: { enabled: true, autoStaticPathsDiscovery: false },
   },
 });
