@@ -78,7 +78,7 @@ function PostPage() {
           </div>
           <div className="mt-16 border border-border p-8">
             <p className="font-display text-2xl uppercase">Want a site that gets found?</p>
-            <p className="mt-3 text-sm leading-6 text-muted-foreground">BuildrWeb builds fast local websites for UK tradespeople from £350 setup.</p>
+            <p className="mt-3 text-sm leading-6 text-muted-foreground">BuildrWeb builds fast local websites, AI voice agents and automations for UK tradespeople.</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={post.cta.href} className="button-primary">{post.cta.text}</a>
               <a href="/blog" className="button-ghost">More articles</a>

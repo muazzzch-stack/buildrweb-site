@@ -4,10 +4,11 @@ import { Facebook, Instagram, MessageCircle } from "lucide-react";
 import logo from "@/assets/logo.webp";
 import wordmark from "@/assets/wordmark.webp";
 import { gsap, useScrollFx } from "@/lib/motion";
+import { TRADES } from "@/lib/trades";
 
 const LINKS = [{ label: "Services", href: "/#services" }, { label: "Our Work", href: "/#work" },
   { label: "Automations", href: "/#automations" }, { label: "Why Us", href: "/#why" }, { label: "Process", href: "/#process" }, { label: "Contact", href: "/#contact" }];
-const TRADE_LINKS = [{ label: "Plumbers", href: "/websites-for-plumbers" }, { label: "Electricians", href: "/websites-for-electricians" }, { label: "Roofers", href: "/websites-for-roofers" }, { label: "Locksmiths", href: "/websites-for-locksmiths" }, { label: "Blog", href: "/blog" }];
+const TRADE_LINKS = [...TRADES.map((t) => ({ label: t.label, href: `/${t.slug}` })), { label: "Blog", href: "/blog" }];
 const SOCIALS = [{ label: "Instagram", href: "https://www.instagram.com/buildrweb_", Icon: Instagram }, { label: "WhatsApp", href: "https://wa.me/447916999893", Icon: MessageCircle }, { label: "Facebook", href: "https://www.facebook.com/share/1EDkjiDMri/", Icon: Facebook }];
 
 export function Footer() {

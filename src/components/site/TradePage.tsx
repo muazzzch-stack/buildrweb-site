@@ -29,12 +29,11 @@ export function tradeHead(trade: Trade) {
             {
               "@type": "Service",
               "@id": `${url}#service`,
-              name: `Websites for ${trade.plural}`,
-              serviceType: `Website design for ${trade.plural}`,
+              name: `Websites, AI voice agents and automation for ${trade.plural}`,
+              serviceType: `Website design, AI voice agents and business automation for ${trade.plural}`,
               provider: { "@id": "https://buildrweb.com/#org" },
               areaServed: { "@type": "Country", name: "United Kingdom" },
               description: trade.description,
-              offers: { "@type": "Offer", priceCurrency: "GBP", price: "350", description: "Setup fee. £39 per month for hosting and maintenance." },
             },
             {
               "@type": "FAQPage",
@@ -72,7 +71,7 @@ export function TradePage({ trade }: { trade: Trade }) {
           <p className="mt-10 max-w-2xl text-base leading-7 text-muted-foreground">{trade.intro}</p>
           <div className="mt-10 flex flex-wrap gap-3">
             <a href="/#contact" className="button-primary">Get a free quote</a>
-            <a href={trade.demo.href} {...(trade.demo.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="button-ghost">{trade.demo.label}</a>
+            <a href={trade.demo.href} target="_blank" rel="noopener noreferrer" className="button-ghost">{trade.demo.label}</a>
           </div>
 
           <section className="mt-28 border-t border-border pt-10">
@@ -97,17 +96,18 @@ export function TradePage({ trade }: { trade: Trade }) {
           </section>
 
           <section className="mt-28 border-t border-border pt-10">
-            <p className="label-eyebrow">Simple pricing</p>
-            <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <p className="label-eyebrow">AI voice agents and automation</p>
+            <h2 className="mt-6 max-w-3xl font-display text-3xl uppercase leading-tight md:text-5xl">Never miss a call or an enquiry.</h2>
+            <div className="mt-10 grid gap-6 md:grid-cols-2">
               <div className="border border-border p-8">
-                <p className="font-mono text-[11px] uppercase tracking-[.14em] text-primary">Standard WordPress site</p>
-                <p className="mt-4 font-display text-5xl">£350 <span className="text-base text-muted-foreground">setup</span></p>
-                <p className="mt-2 text-sm text-muted-foreground">+ £39 a month for hosting, maintenance and small edits.</p>
+                <p className="font-mono text-[11px] uppercase tracking-[.14em] text-primary">AI voice agent</p>
+                <p className="mt-4 text-sm leading-6 text-muted-foreground">{trade.ai.voice}</p>
               </div>
               <div className="border border-border p-8">
-                <p className="font-mono text-[11px] uppercase tracking-[.14em] text-primary">Premium animated site</p>
-                <p className="mt-4 font-display text-5xl">£850 <span className="text-base text-muted-foreground">setup</span></p>
-                <p className="mt-2 text-sm text-muted-foreground">+ £39 a month. Custom animated design, hosted and looked after by us.</p>
+                <p className="font-mono text-[11px] uppercase tracking-[.14em] text-primary">Automations</p>
+                <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-6 text-muted-foreground">
+                  {trade.ai.automations.map((a) => <li key={a}>{a}</li>)}
+                </ul>
               </div>
             </div>
             <p className="mt-5 text-xs text-faint">{trade.demo.note}</p>
@@ -136,7 +136,7 @@ export function TradePage({ trade }: { trade: Trade }) {
 
           <nav aria-label="Websites for other trades" className="mt-20 flex flex-wrap items-center gap-x-6 gap-y-3 font-mono text-[11px] uppercase tracking-[.12em] text-muted-foreground">
             <span className="text-faint">Also for</span>
-            {others.map((o) => <a key={o.slug} href={`/${o.slug}`} className="transition-colors hover:text-primary">{o.plural}</a>)}
+            {others.map((o) => <a key={o.slug} href={`/${o.slug}`} className="transition-colors hover:text-primary">{o.label}</a>)}
             <a href="/blog" className="transition-colors hover:text-primary">Blog</a>
           </nav>
         </div>

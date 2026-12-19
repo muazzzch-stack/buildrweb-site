@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { Gauge, Workflow, PhoneCall, Code2, PanelsTopLeft } from "lucide-react";
 import { gsap, EASE_OUT, useScrollFx } from "@/lib/motion";
 import { SectionIntro } from "./primitives";
+import { TRADES } from "@/lib/trades";
 
 const SERVICES = [
   { n: "01", Icon: PanelsTopLeft, title: "WordPress Websites", body: "Fast, SEO-ready websites that are easy to edit. Keep your pages current and turn visitors into enquiries.", tag: "Easy to edit" },
@@ -40,11 +41,10 @@ export function Services() {
           ))}
         </div>
         <p className="mt-8 font-mono text-[11px] uppercase tracking-[.12em] text-muted-foreground">
-          Websites for{" "}
-          <a href="/websites-for-plumbers" className="text-primary hover:underline">plumbers</a>,{" "}
-          <a href="/websites-for-electricians" className="text-primary hover:underline">electricians</a>,{" "}
-          <a href="/websites-for-roofers" className="text-primary hover:underline">roofers</a> and{" "}
-          <a href="/websites-for-locksmiths" className="text-primary hover:underline">locksmiths</a>
+          Built for:{" "}
+          {TRADES.map((t, i) => (
+            <span key={t.slug}>{i > 0 ? ", " : ""}<a href={`/${t.slug}`} className="text-primary hover:underline">{t.plural}</a></span>
+          ))}
         </p>
       </div>
     </section>

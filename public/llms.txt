@@ -12,10 +12,13 @@ BuildrWeb builds WordPress websites, AI receptionists that answer calls, and aut
 
 ## Websites by trade
 
-- [Websites for plumbers](https://buildrweb.com/websites-for-plumbers): fast local websites for plumbers and heating engineers.
-- [Websites for electricians](https://buildrweb.com/websites-for-electricians): websites for electricians, EICR, rewires and EV chargers.
-- [Websites for roofers](https://buildrweb.com/websites-for-roofers): photo-led websites for roofers.
-- [Websites for locksmiths](https://buildrweb.com/websites-for-locksmiths): trusted local websites for locksmiths.
+- [Websites for plumbers](https://buildrweb.com/websites-for-plumbers): websites, AI voice agents and automation for plumbers and heating engineers.
+- [Websites for electricians](https://buildrweb.com/websites-for-electricians): websites, AI voice agents and automation for electricians.
+- [Websites for roofers](https://buildrweb.com/websites-for-roofers): websites, AI voice agents and automation for roofers.
+- [Websites for locksmiths](https://buildrweb.com/websites-for-locksmiths): websites, AI voice agents and automation for locksmiths.
+- [Websites for garden designers](https://buildrweb.com/websites-for-garden-designers): websites, AI voice agents and automation for garden designers and landscapers.
+- [Websites for dentists](https://buildrweb.com/websites-for-dentists): websites, AI voice agents and automation for dental practices.
+- [Websites for builders](https://buildrweb.com/websites-for-builders): websites, AI voice agents and automation for builders and building contractors.
 - [Blog](https://buildrweb.com/blog): website and local SEO advice for UK tradespeople.
 
 ## Work and process
