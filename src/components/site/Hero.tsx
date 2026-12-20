@@ -31,19 +31,19 @@ export function Hero() {
       <div data-hero-content className="container-x relative flex min-h-[calc(94svh-96px)] flex-col justify-between py-12 md:py-16">
         <div className="grid items-end gap-10 lg:grid-cols-[1fr_300px]">
           <div>
-            <p className="hero-fade label-eyebrow" style={{ animationDelay: "0s" }}>Web, AI and automation studio</p>
+            <p className="hero-fade label-eyebrow" style={{ animationDelay: ".5s" }}>Web, AI and automation studio</p>
             <h1 className="display-xl mt-8">
-              <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block max-[480px]:text-[34px]" style={{ animationDelay: "0s" }}>Websites, AI Voice Agents</span></span>
-              <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block text-primary max-[480px]:text-[34px]" style={{ animationDelay: ".05s" }}>&amp; Automations.</span></span>
+              <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block max-[480px]:text-[34px]" style={{ animationDelay: ".35s" }}>Websites, AI Voice Agents</span></span>
+              <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block text-primary max-[480px]:text-[34px]" style={{ animationDelay: ".45s" }}>&amp; Automations.</span></span>
             </h1>
           </div>
-          <div className="hero-fade border-l border-border pl-6" style={{ animationDelay: ".1s" }}>
+          <div className="hero-fade border-l border-border pl-6" style={{ animationDelay: ".55s" }}>
             <p className="text-[15px] leading-7 text-muted-foreground">We build fast websites, AI receptionists that answer calls when you cannot, and automations that follow up for you. Stop losing enquiries to missed calls and slow replies.</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:flex-col"><MagneticLink href="#contact">Launch your system <ArrowUpRight size={15} /></MagneticLink><MagneticLink href="#automations" variant="ghost">See the demos</MagneticLink></div>
           </div>
         </div>
 
-        <div className="hero-fade mt-16 grid gap-8 border-t border-border pt-6 md:grid-cols-[1fr_auto] md:items-end" style={{ animationDelay: ".15s" }}>
+        <div className="hero-fade mt-16 grid gap-8 border-t border-border pt-6 md:grid-cols-[1fr_auto] md:items-end" style={{ animationDelay: ".65s" }}>
           <div className="grid grid-cols-3 gap-4">{METRICS.map((metric) => <div key={metric.label}><p className="font-display text-2xl font-medium md:text-4xl">{metric.value}</p><p className="mt-1 font-mono text-[9px] uppercase tracking-[.14em] text-faint">{metric.label}</p></div>)}</div>
           <a href="#services" className="hidden items-center gap-3 font-mono text-[10px] uppercase tracking-[.15em] text-muted-foreground md:flex">Scroll to explore <ArrowDownRight size={15} className="text-primary" /></a>
         </div>
