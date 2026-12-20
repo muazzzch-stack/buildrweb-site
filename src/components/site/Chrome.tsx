@@ -1,32 +1,15 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowUp } from "lucide-react";
-import { gsap, ScrollTrigger, prefersReducedMotion, scrollToPosition } from "@/lib/motion";
+import { gsap, ScrollTrigger, loadMotion, prefersReducedMotion, scrollToPosition } from "@/lib/motion";
 
-const TERMINAL_LINES = ["BOOT / BUILDRWEB", "LOADING WEB + AI SYSTEMS", "CALIBRATING PERFORMANCE", "READY"];
 
 export function Loader() {
-  // The boot screen is pure CSS (see .boot in styles.css) so it runs from the very first paint, before any
-  // JavaScript has loaded. React only removes it from the DOM once the animation has finished.
-  const [gone, setGone] = useState(false);
+  // No boot screen: it hid the page on load and hurt the speed scores. This only signals that the page is ready.
   useEffect(() => {
     document.documentElement.dataset["siteReady"] = "true";
     window.dispatchEvent(new Event("buildrweb:ready"));
-    const timer = window.setTimeout(() => setGone(true), 1400);
-    return () => window.clearTimeout(timer);
   }, []);
-  if (gone) return null;
-
-  return (
-    <div aria-hidden className="boot pointer-events-none fixed inset-0 z-[20000] flex items-center justify-center bg-background px-6">
-      <div className="w-full max-w-xl font-mono text-[11px] uppercase tracking-[0.12em]">
-        <div className="mb-8 flex justify-between text-faint"><span>BuildrWeb system</span><span className="boot-pct" /></div>
-        <div className="space-y-3">
-          {TERMINAL_LINES.map((line, index) => <p key={line} className="boot-line text-foreground" style={{ animationDelay: `${index * 0.12}s` }}><span className="mr-3 text-primary">&gt;</span>{line}</p>)}
-        </div>
-        <div className="mt-8 h-px bg-border"><div className="boot-bar h-px origin-left bg-primary" /></div>
-      </div>
-    </div>
-  );
+  return null;
 }
 
 /**
@@ -39,7 +22,7 @@ export function SmoothScroll() {
     let destroyed = false;
     let cleanup = () => {};
 
-    void import("lenis").then(({ default: Lenis }) => {
+    void Promise.all([import("lenis"), loadMotion()]).then(([{ default: Lenis }]) => {
       if (destroyed) return;
       const lenis = new Lenis({ duration: 1.2, easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
       window.__lenis = lenis;

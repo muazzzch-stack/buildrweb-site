@@ -13,6 +13,7 @@ import { Founder } from "@/components/site/Founder";
 import { Contact } from "@/components/site/Contact";
 import heroLg from "@/assets/hero-1920.webp";
 import heroSm from "@/assets/hero-960.webp";
+import heroMd from "@/assets/hero-1366.webp";
 import heroXs from "@/assets/hero-640.webp";
 
 const TITLE = "BuildrWeb | Websites for UK Tradespeople, AI Voice Agents & Automations";
@@ -37,7 +38,6 @@ export const Route = createFileRoute("/")({
     ],
     links: [
       { rel: "canonical", href: "https://buildrweb.com/" },
-      { rel: "preload", as: "image", fetchPriority: "high", href: heroLg, imageSrcSet: `${heroXs} 640w, ${heroSm} 960w, ${heroLg} 1920w`, imageSizes: "100vw" },
     ],
   }),
   component: Index,

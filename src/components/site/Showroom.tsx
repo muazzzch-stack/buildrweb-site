@@ -109,7 +109,7 @@ export function Showroom() {
           <div className="relative mt-3 h-full min-h-[13rem] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:h-[min(64svh,32rem)] lg:self-center [clip-path:inset(0_-4%_0_-4%)] lg:[clip-path:inset(-16%_-4%_0_-4%)]">
             {SYSTEMS.map((system, index) => (
               <div key={system.title} data-layer className="absolute inset-0 will-change-transform" style={{ zIndex: index + 1, pointerEvents: index === active ? "auto" : "none" }}>
-                <a href={system.href} target="_blank" rel="noopener noreferrer" tabIndex={index === active ? 0 : -1} aria-hidden={index !== active} aria-label={`Open ${system.title} live website`} data-cursor="link" className="group relative block h-full overflow-hidden border border-border bg-card shadow-[0_30px_90px_rgba(0,0,0,.55)]">
+                <a href={system.href} target="_blank" rel="noopener noreferrer" tabIndex={index === active ? 0 : -1} aria-hidden={index !== active} data-cursor="link" className="group relative block h-full overflow-hidden border border-border bg-card shadow-[0_30px_90px_rgba(0,0,0,.55)]">
                   <div className="flex h-9 items-center gap-2 border-b border-border bg-background px-3">
                     <span className="h-2 w-2 rounded-full border border-faintest" /><span className="h-2 w-2 rounded-full border border-faintest" /><span className="h-2 w-2 rounded-full border border-faintest" />
                     <span className="ml-3 truncate font-mono text-[9px] tracking-[.08em] text-faint">{hostOf(system.href)}</span>
@@ -130,7 +130,7 @@ export function Showroom() {
             </div>
             <div className="mt-5 flex items-center gap-4">
               <span className="font-display text-xl tabular-nums">{pad(active + 1)} <span className="text-faint">/ {pad(total)}</span></span>
-              <div className="hidden gap-1.5 sm:flex">{SYSTEMS.map((system, index) => <button key={system.title} type="button" aria-label={`Show ${system.title}`} aria-current={index === active} onClick={() => goTo(index)} className={`h-1 transition-all duration-500 ${index === active ? "w-8 bg-primary" : "w-4 bg-border hover:bg-faint"}`} />)}</div>
+              <div className="hidden gap-1.5 sm:flex">{SYSTEMS.map((system, index) => <button key={system.title} type="button" aria-label={`Show ${system.title}`} aria-current={index === active} onClick={() => goTo(index)} className="group flex h-6 min-w-6 items-center justify-center"><span className={`block h-1 transition-all duration-500 ${index === active ? "w-8 bg-primary" : "w-4 bg-border group-hover:bg-faint"}`} /></button>)}</div>
               <div className="ml-auto mr-14 flex gap-2 lg:mr-0">
                 <button type="button" aria-label="Previous website" disabled={active === 0} onClick={() => goTo(active - 1)} className="grid h-11 w-11 place-items-center border border-border transition-colors hover:border-primary hover:text-primary disabled:opacity-30 disabled:hover:border-border disabled:hover:text-foreground"><ArrowLeft size={16} /></button>
                 <button type="button" aria-label="Next website" disabled={active === total - 1} onClick={() => goTo(active + 1)} className="grid h-11 w-11 place-items-center border border-border transition-colors hover:border-primary hover:text-primary disabled:opacity-30 disabled:hover:border-border disabled:hover:text-foreground"><ArrowRight size={16} /></button>

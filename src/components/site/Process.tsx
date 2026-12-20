@@ -18,7 +18,7 @@ export function Process() {
     steps.forEach((step) => {
       const icon = step.querySelector("[data-step-icon]");
       const body = step.querySelector("[data-step-body]");
-      gsap.set(body, { opacity: 0.35, y: 24 });
+      gsap.set(body, { opacity: 0.85, y: 24 });
       ScrollTrigger_activate(step, icon, body);
     });
     function ScrollTrigger_activate(step: Element, icon: Element | null, body: Element | null) {

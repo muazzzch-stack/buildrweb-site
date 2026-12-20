@@ -1,8 +1,36 @@
 import { useEffect, type RefObject } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
+import type gsapLib from "gsap";
+import type { ScrollTrigger as ScrollTriggerClass } from "gsap/ScrollTrigger";
 
-if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger);
+// GSAP and ScrollTrigger are loaded on demand (a separate file) instead of being part of the first script.
+// That keeps the first download small so the page appears sooner. Effects only run in the browser after this
+// has loaded, so `gsap` and `ScrollTrigger` below can be used exactly as before.
+let gsapInstance: typeof gsapLib | undefined;
+let scrollTriggerInstance: typeof ScrollTriggerClass | undefined;
+let loading: Promise<void> | undefined;
+
+export function loadMotion(): Promise<void> {
+  loading ??= Promise.all([import("gsap"), import("gsap/ScrollTrigger")]).then(([core, plugin]) => {
+    gsapInstance = core.default;
+    scrollTriggerInstance = plugin.ScrollTrigger;
+    gsapInstance.registerPlugin(scrollTriggerInstance);
+  });
+  return loading;
+}
+
+const lazy = <T extends object>(get: () => T | undefined, name: string) =>
+  new Proxy({} as T, {
+    get(_target, key) {
+      const value = get();
+      if (!value) throw new Error(`${name} used before it finished loading`);
+      const member = (value as Record<PropertyKey, unknown>)[key];
+      return typeof member === "function" ? (member as (...args: unknown[]) => unknown).bind(value) : member;
+    },
+  });
+
+export const gsap = lazy(() => gsapInstance, "gsap") as typeof gsapLib;
+export const ScrollTrigger = lazy(() => scrollTriggerInstance, "ScrollTrigger") as typeof ScrollTriggerClass;
+export type ScrollTrigger = ScrollTriggerClass;
 
 declare global {
   interface Window {
@@ -14,7 +42,6 @@ declare global {
   }
 }
 
-export { gsap, ScrollTrigger };
 
 /** The one easing used across the site: a long, soft deceleration (Apple-style). */
 export const EASE_OUT = "expo.out";
@@ -61,7 +88,7 @@ export function useScrollFx(ref: RefObject<HTMLElement | null>, setup: (context:
   useEffect(() => {
     const root = ref.current;
     if (!root || prefersReducedMotion()) return;
-    let mm: gsap.MatchMedia | null = null;
+    let mm: ReturnType<typeof gsapLib.matchMedia> | null = null;
     let cancelled = false;
     const run = () => {
       if (cancelled) return;
@@ -72,7 +99,10 @@ export function useScrollFx(ref: RefObject<HTMLElement | null>, setup: (context:
         return setup({ root, q, desktop });
       });
     };
-    if (options.defer === false) run(); else enqueue(run);
+    void loadMotion().then(() => {
+      if (cancelled) return;
+      if (options.defer === false) run(); else enqueue(run);
+    });
     return () => { cancelled = true; mm?.revert(); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
