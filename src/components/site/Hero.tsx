@@ -29,18 +29,16 @@ export function Hero() {
       <div className="hero-overlay absolute inset-0" aria-hidden />
       <div className="grid-field absolute inset-0 opacity-30" aria-hidden />
       <div data-hero-content className="container-x relative flex min-h-[calc(94svh-96px)] flex-col justify-between py-12 md:py-16">
-        <div className="grid items-end gap-10 lg:grid-cols-[1fr_300px]">
+        <div>
           <div>
             <p className="hero-fade label-eyebrow" style={{ animationDelay: ".5s" }}>For US contractors and local services</p>
             <h1 className="display-xl mt-8">
               <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block max-[480px]:text-[34px] min-[481px]:text-[clamp(2.4rem,5.3vw,5rem)]" style={{ animationDelay: ".35s" }}>Contractor Websites</span></span>
               <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block text-primary max-[480px]:text-[34px] min-[481px]:text-[clamp(2.4rem,5.3vw,5rem)]" style={{ animationDelay: ".45s" }}>&amp; AI Receptionists.</span></span>
             </h1>
+            <p className="hero-fade mt-7 max-w-2xl text-lg leading-8 text-muted-foreground md:text-xl" style={{ animationDelay: ".55s" }}><strong className="font-semibold text-foreground">Turn missed calls into booked jobs.</strong> Fast websites and a 24/7 AI receptionist for US plumbers, roofers and electricians.</p>
           </div>
-          <div className="hero-fade border-l border-border pl-6" style={{ animationDelay: ".55s" }}>
-            <p className="text-[15px] leading-7 text-muted-foreground">We build fast websites and AI receptionists that answer calls when you cannot.</p>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:flex-col"><MagneticLink href="#contact">Get started <ArrowUpRight size={15} /></MagneticLink><MagneticLink href="#automations" variant="ghost">See the demos</MagneticLink></div>
-          </div>
+          <div className="hero-fade mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: ".65s" }}><MagneticLink href="#contact">Get started <ArrowUpRight size={15} /></MagneticLink><MagneticLink href="#automations" variant="ghost">See the demos</MagneticLink></div>
         </div>
 
         <div className="hero-fade mt-16 grid gap-8 border-t border-border pt-6 md:grid-cols-[1fr_auto] md:items-end" style={{ animationDelay: ".65s" }}>
