@@ -4,10 +4,10 @@
       "identifier": "urn:air:buildrweb.com:site:business-profile",
       "displayName": "BuildrWeb business profile and services",
       "type": "application/ld+json",
-      "description": "Schema.org description of BuildrWeb, a remote-first studio that builds websites, AI voice agents and business automations for UK tradespeople and local service businesses.",
-      "tags": ["web design", "ai voice agents", "automation", "local seo", "uk"],
+      "description": "Schema.org description of BuildrWeb, a remote-first studio that builds websites, AI voice agents and business automations for US contractors and local service businesses.",
+      "tags": ["web design", "ai voice agents", "automation", "local seo", "usa"],
       "representativeQueries": [
-        "web design agency for UK tradespeople",
+        "websites for US contractors",
         "AI receptionist that answers calls for a plumbing business",
         "automate booking confirmations and reminders for a dental practice"
       ],
@@ -17,8 +17,8 @@
         "name": "BuildrWeb",
         "url": "https://buildrweb.com/",
         "email": "hello@buildrweb.com",
-        "areaServed": { "@type": "Country", "name": "United Kingdom" },
-        "description": "Remote-first websites, AI voice agents and business automations for UK tradespeople and local service businesses.",
+        "areaServed": { "@type": "Country", "name": "United States" },
+        "description": "Remote-first websites, AI voice agents and business automations for US contractors and local service businesses.",
         "knowsAbout": ["WordPress websites", "AI voice agents", "Business automation", "Local SEO"],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",

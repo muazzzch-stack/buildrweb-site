@@ -9,11 +9,11 @@ const images = import.meta.glob<string>("@/assets/showroom/*.webp", { eager: tru
 const imageFor = (file: string) => Object.entries(images).find(([path]) => path.endsWith(`/${file}`))?.[1] ?? "";
 
 const SYSTEMS = [
-  { title: "Rowan & Reed", badge: "Garden Design", file: "garden.webp", href: "https://garden-design.buildrweb.com/" },
+  { title: "Rowan & Reed", badge: "Landscaping", file: "garden.webp", href: "https://garden-design.buildrweb.com/" },
   { title: "Marlow Dental Studio", badge: "Dentistry", file: "dentist.webp", href: "https://dentist.buildrweb.com/" },
   { title: "Kestrel Electrical", badge: "Electrical", file: "electrician.webp", href: "https://electrician.buildrweb.com/" },
-  { title: "Hale & Thorn", badge: "Building", file: "builder.webp", href: "https://builder.buildrweb.com/" },
-  { title: "Clearwall", badge: "Damp & Insulation", file: "insulation.webp", href: "https://insulation.buildrweb.com/" },
+  { title: "Hale & Thorn", badge: "Home Building", file: "builder.webp", href: "https://builder.buildrweb.com/" },
+  { title: "Clearwall", badge: "Insulation", file: "insulation.webp", href: "https://insulation.buildrweb.com/" },
   { title: "Ashdown Roofing", badge: "Roofing", file: "roofing.webp", href: "https://roofing.buildrweb.com/" },
 ];
 
@@ -83,7 +83,7 @@ export function Showroom() {
     return (
       <section ref={ref} id="work" className="section-y border-y border-border bg-secondary/40">
         <div className="container-x">
-          <SectionIntro index="02 / 07" label="Sample websites" title={TITLE} copy={COPY} />
+          <SectionIntro index="02 / 08" label="Sample websites" title={TITLE} copy={COPY} />
           <div className="mt-20 grid gap-5 md:grid-cols-2">
             {SYSTEMS.map((system) => (
               <a key={system.title} href={system.href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${system.title} live website`} className="group block border border-border bg-card">
@@ -102,7 +102,7 @@ export function Showroom() {
       <div data-stack-pin className="relative h-[100svh] overflow-hidden">
         <div className="container-x grid h-full grid-rows-[auto_minmax(0,1fr)_auto] gap-4 pt-24 pb-6 lg:grid-cols-[.78fr_1.22fr] lg:grid-rows-[1fr_1fr] lg:gap-x-12 lg:gap-y-0 lg:pt-28 lg:pb-10">
           <div className="lg:col-start-1 lg:row-start-1 lg:self-end">
-            <SectionIntro compact index="02 / 07" label="Sample websites" title={TITLE} variant="tilt" />
+            <SectionIntro compact index="02 / 08" label="Sample websites" title={TITLE} variant="tilt" />
             <p className="mt-5 hidden max-w-md text-sm leading-7 text-muted-foreground lg:block">{COPY}</p>
           </div>
 

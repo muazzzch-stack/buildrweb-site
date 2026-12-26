@@ -9,6 +9,7 @@ import { Showroom } from "@/components/site/Showroom";
 import { Automations } from "@/components/site/Automations";
 import { WhyUs } from "@/components/site/WhyUs";
 import { Process } from "@/components/site/Process";
+import { Pricing } from "@/components/site/Pricing";
 import { Founder } from "@/components/site/Founder";
 import { Contact } from "@/components/site/Contact";
 import heroLg from "@/assets/hero-1920.webp";
@@ -16,8 +17,8 @@ import heroSm from "@/assets/hero-960.webp";
 import heroMd from "@/assets/hero-1366.webp";
 import heroXs from "@/assets/hero-640.webp";
 
-const TITLE = "BuildrWeb | Websites for UK Tradespeople, AI Voice Agents & Automations";
-const DESCRIPTION = "Fast websites for UK plumbers, electricians, roofers, builders and other local trades, plus 24/7 AI voice agents and automations that answer calls, book jobs and follow up.";
+const TITLE = "Contractor Websites & AI Receptionist | BuildrWeb";
+const DESCRIPTION = "Websites for US contractors from $499 setup and $49 a month, plus an AI receptionist that answers missed calls for plumbers, roofers and electricians.";
 const OG = "https://buildrweb.com/og-image.jpg";
 
 export const Route = createFileRoute("/")({
@@ -25,7 +26,6 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },
-      { name: "keywords", content: "websites for UK businesses, WordPress websites, AI voice agents UK, AI receptionists, business automations, local SEO, BuildrWeb" },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:url", content: "https://buildrweb.com/" },
@@ -58,6 +58,7 @@ function Index() {
         <Showroom />
         <Automations />
         <WhyUs />
+        <Pricing />
         <Process />
         <Founder />
         <Contact />

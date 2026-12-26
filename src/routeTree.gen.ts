@@ -11,13 +11,14 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as WebsitesForBuildersRouteImport } from './routes/websites-for-builders'
 import { Route as WebsitesForDentistsRouteImport } from './routes/websites-for-dentists'
 import { Route as WebsitesForElectriciansRouteImport } from './routes/websites-for-electricians'
-import { Route as WebsitesForGardenDesignersRouteImport } from './routes/websites-for-garden-designers'
+import { Route as WebsitesForLandscapersRouteImport } from './routes/websites-for-landscapers'
 import { Route as WebsitesForLocksmithsRouteImport } from './routes/websites-for-locksmiths'
 import { Route as WebsitesForPlumbersRouteImport } from './routes/websites-for-plumbers'
+import { Route as WebsitesForRemodelersRouteImport } from './routes/websites-for-remodelers'
 import { Route as WebsitesForRoofersRouteImport } from './routes/websites-for-roofers'
+import { Route as WebsitesForWaterproofingContractorsRouteImport } from './routes/websites-for-waterproofing-contractors'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
@@ -31,11 +32,6 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WebsitesForBuildersRoute = WebsitesForBuildersRouteImport.update({
-  id: '/websites-for-builders',
-  path: '/websites-for-builders',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const WebsitesForDentistsRoute = WebsitesForDentistsRouteImport.update({
   id: '/websites-for-dentists',
   path: '/websites-for-dentists',
@@ -46,12 +42,11 @@ const WebsitesForElectriciansRoute = WebsitesForElectriciansRouteImport.update({
   path: '/websites-for-electricians',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WebsitesForGardenDesignersRoute =
-  WebsitesForGardenDesignersRouteImport.update({
-    id: '/websites-for-garden-designers',
-    path: '/websites-for-garden-designers',
-    getParentRoute: () => rootRouteImport,
-  } as any)
+const WebsitesForLandscapersRoute = WebsitesForLandscapersRouteImport.update({
+  id: '/websites-for-landscapers',
+  path: '/websites-for-landscapers',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WebsitesForLocksmithsRoute = WebsitesForLocksmithsRouteImport.update({
   id: '/websites-for-locksmiths',
   path: '/websites-for-locksmiths',
@@ -62,11 +57,22 @@ const WebsitesForPlumbersRoute = WebsitesForPlumbersRouteImport.update({
   path: '/websites-for-plumbers',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WebsitesForRemodelersRoute = WebsitesForRemodelersRouteImport.update({
+  id: '/websites-for-remodelers',
+  path: '/websites-for-remodelers',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WebsitesForRoofersRoute = WebsitesForRoofersRouteImport.update({
   id: '/websites-for-roofers',
   path: '/websites-for-roofers',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WebsitesForWaterproofingContractorsRoute =
+  WebsitesForWaterproofingContractorsRouteImport.update({
+    id: '/websites-for-waterproofing-contractors',
+    path: '/websites-for-waterproofing-contractors',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
   id: '/blog/',
   path: '/blog/',
@@ -81,26 +87,28 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/privacy': typeof PrivacyRoute
-  '/websites-for-builders': typeof WebsitesForBuildersRoute
   '/websites-for-dentists': typeof WebsitesForDentistsRoute
   '/websites-for-electricians': typeof WebsitesForElectriciansRoute
-  '/websites-for-garden-designers': typeof WebsitesForGardenDesignersRoute
+  '/websites-for-landscapers': typeof WebsitesForLandscapersRoute
   '/websites-for-locksmiths': typeof WebsitesForLocksmithsRoute
   '/websites-for-plumbers': typeof WebsitesForPlumbersRoute
+  '/websites-for-remodelers': typeof WebsitesForRemodelersRoute
   '/websites-for-roofers': typeof WebsitesForRoofersRoute
+  '/websites-for-waterproofing-contractors': typeof WebsitesForWaterproofingContractorsRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/privacy': typeof PrivacyRoute
-  '/websites-for-builders': typeof WebsitesForBuildersRoute
   '/websites-for-dentists': typeof WebsitesForDentistsRoute
   '/websites-for-electricians': typeof WebsitesForElectriciansRoute
-  '/websites-for-garden-designers': typeof WebsitesForGardenDesignersRoute
+  '/websites-for-landscapers': typeof WebsitesForLandscapersRoute
   '/websites-for-locksmiths': typeof WebsitesForLocksmithsRoute
   '/websites-for-plumbers': typeof WebsitesForPlumbersRoute
+  '/websites-for-remodelers': typeof WebsitesForRemodelersRoute
   '/websites-for-roofers': typeof WebsitesForRoofersRoute
+  '/websites-for-waterproofing-contractors': typeof WebsitesForWaterproofingContractorsRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog': typeof BlogIndexRoute
 }
@@ -108,13 +116,14 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/privacy': typeof PrivacyRoute
-  '/websites-for-builders': typeof WebsitesForBuildersRoute
   '/websites-for-dentists': typeof WebsitesForDentistsRoute
   '/websites-for-electricians': typeof WebsitesForElectriciansRoute
-  '/websites-for-garden-designers': typeof WebsitesForGardenDesignersRoute
+  '/websites-for-landscapers': typeof WebsitesForLandscapersRoute
   '/websites-for-locksmiths': typeof WebsitesForLocksmithsRoute
   '/websites-for-plumbers': typeof WebsitesForPlumbersRoute
+  '/websites-for-remodelers': typeof WebsitesForRemodelersRoute
   '/websites-for-roofers': typeof WebsitesForRoofersRoute
+  '/websites-for-waterproofing-contractors': typeof WebsitesForWaterproofingContractorsRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -123,39 +132,42 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/privacy'
-    | '/websites-for-builders'
     | '/websites-for-dentists'
     | '/websites-for-electricians'
-    | '/websites-for-garden-designers'
+    | '/websites-for-landscapers'
     | '/websites-for-locksmiths'
     | '/websites-for-plumbers'
+    | '/websites-for-remodelers'
     | '/websites-for-roofers'
+    | '/websites-for-waterproofing-contractors'
     | '/blog/$slug'
     | '/blog/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/privacy'
-    | '/websites-for-builders'
     | '/websites-for-dentists'
     | '/websites-for-electricians'
-    | '/websites-for-garden-designers'
+    | '/websites-for-landscapers'
     | '/websites-for-locksmiths'
     | '/websites-for-plumbers'
+    | '/websites-for-remodelers'
     | '/websites-for-roofers'
+    | '/websites-for-waterproofing-contractors'
     | '/blog/$slug'
     | '/blog'
   id:
     | '__root__'
     | '/'
     | '/privacy'
-    | '/websites-for-builders'
     | '/websites-for-dentists'
     | '/websites-for-electricians'
-    | '/websites-for-garden-designers'
+    | '/websites-for-landscapers'
     | '/websites-for-locksmiths'
     | '/websites-for-plumbers'
+    | '/websites-for-remodelers'
     | '/websites-for-roofers'
+    | '/websites-for-waterproofing-contractors'
     | '/blog/$slug'
     | '/blog/'
   fileRoutesById: FileRoutesById
@@ -163,13 +175,14 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   PrivacyRoute: typeof PrivacyRoute
-  WebsitesForBuildersRoute: typeof WebsitesForBuildersRoute
   WebsitesForDentistsRoute: typeof WebsitesForDentistsRoute
   WebsitesForElectriciansRoute: typeof WebsitesForElectriciansRoute
-  WebsitesForGardenDesignersRoute: typeof WebsitesForGardenDesignersRoute
+  WebsitesForLandscapersRoute: typeof WebsitesForLandscapersRoute
   WebsitesForLocksmithsRoute: typeof WebsitesForLocksmithsRoute
   WebsitesForPlumbersRoute: typeof WebsitesForPlumbersRoute
+  WebsitesForRemodelersRoute: typeof WebsitesForRemodelersRoute
   WebsitesForRoofersRoute: typeof WebsitesForRoofersRoute
+  WebsitesForWaterproofingContractorsRoute: typeof WebsitesForWaterproofingContractorsRoute
   BlogSlugRoute: typeof BlogSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -190,13 +203,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/websites-for-builders': {
-      id: '/websites-for-builders'
-      path: '/websites-for-builders'
-      fullPath: '/websites-for-builders'
-      preLoaderRoute: typeof WebsitesForBuildersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/websites-for-dentists': {
       id: '/websites-for-dentists'
       path: '/websites-for-dentists'
@@ -211,11 +217,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebsitesForElectriciansRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/websites-for-garden-designers': {
-      id: '/websites-for-garden-designers'
-      path: '/websites-for-garden-designers'
-      fullPath: '/websites-for-garden-designers'
-      preLoaderRoute: typeof WebsitesForGardenDesignersRouteImport
+    '/websites-for-landscapers': {
+      id: '/websites-for-landscapers'
+      path: '/websites-for-landscapers'
+      fullPath: '/websites-for-landscapers'
+      preLoaderRoute: typeof WebsitesForLandscapersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/websites-for-locksmiths': {
@@ -232,11 +238,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebsitesForPlumbersRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/websites-for-remodelers': {
+      id: '/websites-for-remodelers'
+      path: '/websites-for-remodelers'
+      fullPath: '/websites-for-remodelers'
+      preLoaderRoute: typeof WebsitesForRemodelersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/websites-for-roofers': {
       id: '/websites-for-roofers'
       path: '/websites-for-roofers'
       fullPath: '/websites-for-roofers'
       preLoaderRoute: typeof WebsitesForRoofersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/websites-for-waterproofing-contractors': {
+      id: '/websites-for-waterproofing-contractors'
+      path: '/websites-for-waterproofing-contractors'
+      fullPath: '/websites-for-waterproofing-contractors'
+      preLoaderRoute: typeof WebsitesForWaterproofingContractorsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -259,13 +279,15 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   PrivacyRoute: PrivacyRoute,
-  WebsitesForBuildersRoute: WebsitesForBuildersRoute,
   WebsitesForDentistsRoute: WebsitesForDentistsRoute,
   WebsitesForElectriciansRoute: WebsitesForElectriciansRoute,
-  WebsitesForGardenDesignersRoute: WebsitesForGardenDesignersRoute,
+  WebsitesForLandscapersRoute: WebsitesForLandscapersRoute,
   WebsitesForLocksmithsRoute: WebsitesForLocksmithsRoute,
   WebsitesForPlumbersRoute: WebsitesForPlumbersRoute,
+  WebsitesForRemodelersRoute: WebsitesForRemodelersRoute,
   WebsitesForRoofersRoute: WebsitesForRoofersRoute,
+  WebsitesForWaterproofingContractorsRoute:
+    WebsitesForWaterproofingContractorsRoute,
   BlogSlugRoute: BlogSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
 }

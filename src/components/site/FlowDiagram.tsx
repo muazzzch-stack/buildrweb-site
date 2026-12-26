@@ -93,7 +93,7 @@ function build(kind: FlowKind): Flow {
   const B2 = 526;
   const labels = ["HOT Lead", "WARM Lead", "COLD Lead"];
   const lanes: { first: Node; second?: Node }[] = [
-    { first: branch(LANES[0], "Alert Agent", "GMAIL", "05", "mail", B1, 10), second: branch(LANES[0], "Book Viewing", "CALENDAR", "06", "calendar", B2, 12) },
+    { first: branch(LANES[0], "Alert Agent", "GMAIL", "05", "mail", B1, 10), second: branch(LANES[0], "Book Showing", "CALENDAR", "06", "calendar", B2, 12) },
     { first: branch(LANES[1], "Wait 1 Day", "DELAY", "07", "wait", B1, 10), second: branch(LANES[1], "Nurture Email", "GMAIL", "08", "mail", B2, 12) },
     { first: branch(LANES[2], "Thank You", "GMAIL", "09", "mail", B1, 10) },
   ];

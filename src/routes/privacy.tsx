@@ -4,7 +4,7 @@ import { Footer } from "@/components/site/Footer";
 import { BackToTop, CustomCursor, ScrollProgress, SmoothScroll } from "@/components/site/Chrome";
 import { LAST_UPDATED, SECTIONS } from "@/lib/privacy-content";
 
-const DESCRIPTION = "How BuildrWeb handles personal data for websites, AI voice agents and automations: what we collect, the apps we use, the access we request, retention, transfers and your UK GDPR rights.";
+const DESCRIPTION = "How BuildrWeb handles personal data for websites, AI voice agents and automations: what we collect, the apps we use, the access we request, retention, transfers and your US privacy rights.";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({
@@ -43,7 +43,7 @@ function PrivacyPage() {
           </h1>
           <div className="mt-12 grid gap-8 border-t border-border pt-6 md:grid-cols-[1fr_auto]">
             <p className="max-w-xl text-base leading-7 text-muted-foreground">
-              A detailed explanation of the data BuildrWeb collects for websites, AI voice agents and automations, the apps and access involved, how a remote-first studio protects it, and the control you keep under UK GDPR and the Data Protection Act 2018.
+              A detailed explanation of the data BuildrWeb collects for websites, AI voice agents and automations, the apps and access involved, how a remote-first studio protects it, and your US privacy rights.
             </p>
             <p className="font-mono text-[10px] uppercase tracking-[.15em] text-faint">Last updated / {LAST_UPDATED}</p>
           </div>

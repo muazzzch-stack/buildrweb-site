@@ -64,7 +64,7 @@ export const Route = createRootRoute({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
-            { "@type": "WebSite", "@id": "https://buildrweb.com/#website", url: "https://buildrweb.com/", name: "BuildrWeb", inLanguage: "en-GB", publisher: { "@id": "https://buildrweb.com/#org" } },
+            { "@type": "WebSite", "@id": "https://buildrweb.com/#website", url: "https://buildrweb.com/", name: "BuildrWeb", inLanguage: "en-US", publisher: { "@id": "https://buildrweb.com/#org" } },
             {
               "@type": "ProfessionalService",
               "@id": "https://buildrweb.com/#org",
@@ -73,11 +73,10 @@ export const Route = createRootRoute({
               logo: "https://buildrweb.com/icon-512.png",
               image: "https://buildrweb.com/og-image.jpg",
               email: "hello@buildrweb.com",
-              telephone: "+447916999893",
-              description: "Remote-first websites, AI voice agents and automations for UK tradespeople and local service businesses",
-              areaServed: { "@type": "Country", name: "United Kingdom" },
+              description: "Remote-first websites, AI voice agents and automations for US contractors and local service businesses",
+              areaServed: { "@type": "Country", name: "United States" },
               knowsAbout: ["WordPress websites", "AI voice agents", "Business automation", "Local SEO"],
-              hasOfferCatalog: { "@type": "OfferCatalog", name: "Services", itemListElement: ["WordPress Websites", "AI-Powered Website Development", "AI Voice Agents", "Business Automations", "Local SEO and Speed"].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })) },
+              hasOfferCatalog: { "@type": "OfferCatalog", name: "Services", itemListElement: [{ "@type": "Offer", price: "499", priceCurrency: "USD", itemOffered: { "@type": "Service", name: "Contractor website design and setup" } }, ...["Website hosting and small changes", "AI Receptionist", "Business Automations", "Local SEO and Speed"].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } }))] },
               sameAs: ["https://www.instagram.com/buildrweb_", "https://www.facebook.com/share/1EDkjiDMri/"],
             },
           ],
@@ -93,7 +92,7 @@ export const Route = createRootRoute({
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en-GB" className="dark">
+    <html lang="en-US" className="dark">
       <head><HeadContent /></head>
       <body>{children}<Scripts /></body>
     </html>

@@ -30,11 +30,11 @@ const DEMOS = [
     filename: "realestate-automation",
     kind: "realestate",
     level: "Advanced",
-    badge: "Harbour Lane Estates · Sample demo",
-    title: "AI Lead Scoring + Viewing Booking",
-    description: "After a call, AI reads the summary and scores the buyer hot, warm or cold. Hot leads alert the agent and book a viewing, warm leads get a next-day follow-up and cold leads get a thank-you.",
-    steps: ["AI scores the lead", "Router picks the path", "Viewing booked"],
-    alt: "Automation flow for Harbour Lane Estates: AI lead scoring, hot, warm and cold routing, viewing booking and follow-up",
+    badge: "Harbor Lane Realty · Sample demo",
+    title: "AI Lead Scoring + Showing Booking",
+    description: "After a call, AI reads the summary and scores the buyer hot, warm or cold. Hot leads alert the agent and book a showing, warm leads get a next-day follow-up and cold leads get a thank-you.",
+    steps: ["AI scores the lead", "Router picks the path", "Showing booked"],
+    alt: "Automation flow for Harbor Lane Realty: AI lead scoring, hot, warm and cold routing, showing booking and follow-up",
   },
 ] as const;
 
@@ -70,7 +70,7 @@ export function Automations() {
   return (
     <section ref={ref} id="automations" className="section-y border-b border-border">
       <div className="container-x">
-        <SectionIntro index="03 / 07" label="Automations" variant="blur" title={[{ text: "Automations in" }, { text: "action.", tone: "primary" }]} copy="Example workflows that run behind the scenes after a call or enquiry. Sample demos for fictional businesses." />
+        <SectionIntro index="03 / 08" label="Automations" variant="blur" title={[{ text: "Automations in" }, { text: "action.", tone: "primary" }]} copy="Example workflows that run behind the scenes after a call or request. Sample demos for fictional businesses." />
         <div className="mt-20 grid gap-5 lg:grid-cols-3">
           {DEMOS.map((demo) => (
             <div key={demo.filename} data-card className="min-w-0">

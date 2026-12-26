@@ -32,7 +32,7 @@ export function tradeHead(trade: Trade) {
               name: `Websites, AI voice agents and automation for ${trade.plural}`,
               serviceType: `Website design, AI voice agents and business automation for ${trade.plural}`,
               provider: { "@id": "https://buildrweb.com/#org" },
-              areaServed: { "@type": "Country", name: "United Kingdom" },
+              areaServed: { "@type": "Country", name: "United States" },
               description: trade.description,
             },
             {
@@ -64,13 +64,13 @@ export function TradePage({ trade }: { trade: Trade }) {
       <main className="relative overflow-hidden pt-36 pb-28">
         <div className="grid-field absolute inset-0 opacity-20" aria-hidden />
         <div className="container-x relative">
-          <p className="label-eyebrow">UK trades / Websites</p>
-          <h1 className="mt-8 font-display text-[clamp(2.8rem,9vw,8rem)] uppercase leading-[.9]">
+          <p className="label-eyebrow">US contractors / Websites</p>
+          <h1 className="mt-8 font-display text-[clamp(2.1rem,9vw,8rem)] uppercase leading-[.9]">
             {trade.h1[0]}<br /><span className="text-stroke">{trade.h1[1]}</span>
           </h1>
           <p className="mt-10 max-w-2xl text-base leading-7 text-muted-foreground">{trade.intro}</p>
           <div className="mt-10 flex flex-wrap gap-3">
-            <a href="/#contact" className="button-primary">Get a free quote</a>
+            <a href="/#contact" className="button-primary">Get a free estimate</a>
             <a href={trade.demo.href} target="_blank" rel="noopener noreferrer" className="button-ghost">{trade.demo.label}</a>
           </div>
 
@@ -97,10 +97,10 @@ export function TradePage({ trade }: { trade: Trade }) {
 
           <section className="mt-28 border-t border-border pt-10">
             <p className="label-eyebrow">AI voice agents and automation</p>
-            <h2 className="mt-6 max-w-3xl font-display text-3xl uppercase leading-tight md:text-5xl">Never miss a call or an enquiry.</h2>
+            <h2 className="mt-6 max-w-3xl font-display text-3xl uppercase leading-tight md:text-5xl">Stop losing calls and requests.</h2>
             <div className="mt-10 grid gap-6 md:grid-cols-2">
               <div className="border border-border p-8">
-                <p className="font-mono text-[11px] uppercase tracking-[.14em] text-primary">AI voice agent</p>
+                <p className="font-mono text-[11px] uppercase tracking-[.14em] text-primary">AI receptionist</p>
                 <p className="mt-4 text-sm leading-6 text-muted-foreground">{trade.ai.voice}</p>
               </div>
               <div className="border border-border p-8">
@@ -126,7 +126,7 @@ export function TradePage({ trade }: { trade: Trade }) {
           </section>
 
           <section className="mt-28 border border-border p-8 md:p-12">
-            <h2 className="font-display text-3xl uppercase leading-tight md:text-5xl">Ready for more {trade.singular} enquiries?</h2>
+            <h2 className="font-display text-3xl uppercase leading-tight md:text-5xl">Ready for more {trade.singular} jobs?</h2>
             <p className="mt-4 max-w-xl text-sm leading-6 text-muted-foreground">Tell us about your business and the area you cover. We usually reply within one working day.</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="/#contact" className="button-primary">Start a project</a>

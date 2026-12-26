@@ -5,6 +5,31 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Old UK page addresses
+[[redirects]]
+  from = "/websites-for-garden-designers"
+  to = "/websites-for-landscapers"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/websites-for-builders"
+  to = "/websites-for-remodelers"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-much-does-a-roofer-website-cost-uk"
+  to = "/blog/how-much-does-a-roofing-website-cost"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/google-business-profile-checklist-for-tradespeople"
+  to = "/blog/google-business-profile-checklist-for-contractors"
+  status = 301
+  force = true
+
 # Static prerendered pages are served directly; anything else falls back to the SPA shell.
 [[redirects]]
   from = "/*"

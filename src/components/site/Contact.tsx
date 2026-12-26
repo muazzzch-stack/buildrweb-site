@@ -7,7 +7,7 @@ import { SectionIntro } from "./primitives";
 
 type FormValues = { name: string; email: string; phone?: string; need: string; trade: string; message: string; _gotcha?: string };
 const FORM_ENDPOINT = "https://formspree.io/f/xvzjlaqd";
-const TRADES = ["Plumber", "Electrician", "Roofer", "Gas Engineer", "HVAC", "Scaffolder", "Builder", "Garage Specialist", "Dentist", "Restaurant", "Estate Agent", "Other"];
+const TRADES = ["Plumber", "Electrician", "Roofer", "Waterproofing", "HVAC", "Remodeler / Builder", "Landscaper", "Locksmith", "Dentist", "Restaurant", "Real Estate Agent", "Other"];
 const METHODS = [{ Icon: Mail, label: "hello@buildrweb.com", href: "mailto:hello@buildrweb.com" }, { Icon: MessageCircle, label: "Chat on WhatsApp", href: "https://wa.me/447916999893" }, { Icon: Instagram, label: "@buildrweb_", href: "https://www.instagram.com/buildrweb_" }];
 const controlClass = "peer w-full border-0 border-b border-border bg-transparent px-0 pt-6 pb-3 text-sm text-foreground outline-none transition-colors placeholder:text-transparent focus:border-primary";
 
@@ -32,7 +32,7 @@ export function Contact() {
     body.append("service_needed", values.need);
     body.append("trade", values.trade);
     body.append("message", values.message);
-    body.append("_subject", `New BuildrWeb enquiry: ${values.need} (${values.trade})`);
+    body.append("_subject", `New BuildrWeb inquiry: ${values.need} (${values.trade})`);
     try {
       const response = await fetch(FORM_ENDPOINT, { method: "POST", headers: { Accept: "application/json" }, body });
       if (response.ok) { setStatus("success"); return; }
@@ -57,7 +57,7 @@ export function Contact() {
   return (
     <section ref={ref} id="contact" className="section-y border-t border-border">
       <div className="container-x">
-        <SectionIntro index="07 / 07" label="Start a project" variant="rise" title={[{ text: "Let's build your" }, { text: "system.", tone: "primary" }]} copy="Tell us about your business and the website, AI voice agent or automations you need. We reply within one working day." />
+        <SectionIntro index="08 / 08" label="Start a project" variant="rise" title={[{ text: "Let's build your" }, { text: "system.", tone: "primary" }]} copy="Tell us about your business and the website, AI receptionist or automations you need. We reply within one working day." />
         <div className="mt-20 grid gap-16 lg:grid-cols-[.75fr_1.25fr]">
           <div>
             <p className="font-display text-2xl uppercase">Prefer a direct line?</p>
@@ -72,11 +72,11 @@ export function Contact() {
                 <Field id="name" label="Full name" error={errors.name?.message}><input id="name" type="text" placeholder="Full name" className={controlClass} {...register("name", { required: "Please enter your name" })} /></Field>
                 <Field id="email" label="Email address" error={errors.email?.message}><input id="email" type="email" placeholder="Email address" className={controlClass} {...register("email", { required: "Please enter your email", pattern: { value: /^\S+@\S+\.\S+$/, message: "Enter a valid email address" } })} /></Field>
                 <Field id="phone" label="Phone number"><input id="phone" type="tel" placeholder="Phone number" className={controlClass} {...register("phone")} /></Field>
-                <Field id="need" label="What do you need?" error={errors.need?.message}><select id="need" className={controlClass} defaultValue="" {...register("need", { required: "Please select what you need" })}><option value="" disabled>Select a service</option>{["Website", "AI Voice Agent", "Automation", "All of the above"].map((need) => <option key={need} value={need}>{need}</option>)}</select></Field>
-                <Field id="trade" label="Your trade" error={errors.trade?.message}><select id="trade" className={controlClass} defaultValue="" {...register("trade", { required: "Please select your trade" })}><option value="" disabled>Select your trade</option>{TRADES.map((trade) => <option key={trade} value={trade}>{trade}</option>)}</select></Field>
+                <Field id="need" label="What do you need?" error={errors.need?.message}><select id="need" className={controlClass} defaultValue="" {...register("need", { required: "Please select what you need" })}><option value="" disabled>Select a service</option>{["Website", "AI Receptionist", "Automation", "All of the above"].map((need) => <option key={need} value={need}>{need}</option>)}</select></Field>
+                <Field id="trade" label="Your business type" error={errors.trade?.message}><select id="trade" className={controlClass} defaultValue="" {...register("trade", { required: "Please select your business type" })}><option value="" disabled>Select your business type</option>{TRADES.map((trade) => <option key={trade} value={trade}>{trade}</option>)}</select></Field>
                 <div className="md:col-span-2"><Field id="message" label="Project details" error={errors.message?.message}><textarea id="message" rows={4} placeholder="Project details" className={`${controlClass} resize-none`} {...register("message", { required: "Please add a short message" })} /></Field></div>
                 {status === "error" ? <div role="alert" className="border border-primary p-4 text-xs leading-6 text-primary md:col-span-2"><p>Your message could not be sent. {detail}</p><p className="mt-2">Please email us directly at <a href="mailto:hello@buildrweb.com" className="underline">hello@buildrweb.com</a> or message us on WhatsApp.</p></div> : null}
-                <Button data-submit type="submit" disabled={status === "loading"} className="button-primary h-auto rounded-none shadow-none whitespace-normal md:col-span-2">{status === "loading" ? <>Sending <Loader2 size={15} className="animate-spin" /></> : <>Send enquiry <ArrowUpRight size={15} /></>}</Button>
+                <Button data-submit type="submit" disabled={status === "loading"} className="button-primary h-auto rounded-none shadow-none whitespace-normal md:col-span-2">{status === "loading" ? <>Sending <Loader2 size={15} className="animate-spin" /></> : <>Send inquiry <ArrowUpRight size={15} /></>}</Button>
               </form>
             )}
           </div>
