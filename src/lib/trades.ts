@@ -17,7 +17,7 @@ export type Trade = {
 
 /** US prices, in one place so every page agrees. */
 export const PRICES = {
-  setup: "$499",
+  setup: "$799",
   monthly: "$49",
   voice: "$99",
   minutes: "200",
@@ -53,7 +53,7 @@ export const TRADES: Trade[] = [
     label: "Plumbers",
     title: "Affordable Plumber Websites & AI Receptionist | BuildrWeb",
     description:
-      "Affordable websites for plumbers: $499 setup, $49 a month. Add an AI receptionist that answers missed calls and takes job details for US plumbing companies.",
+      "Affordable websites for plumbers: $799 setup, $49 a month. Add an AI receptionist that answers missed calls and takes job details for US plumbing companies.",
     h1: ["Websites for", "plumbers."],
     intro:
       "When a pipe bursts or the water heater quits, people search on their phone and call the first plumber who looks trustworthy. BuildrWeb builds fast, mobile-first websites for US plumbing companies, and can add an AI receptionist so a missed call does not become a lost job while you are under a sink.",
@@ -84,7 +84,7 @@ export const TRADES: Trade[] = [
     label: "Electricians",
     title: "Electrician Websites & AI Receptionist | BuildrWeb",
     description:
-      "Websites for US electrical contractors that show your license and bring in estimate requests: $499 setup, $49 a month. Optional AI receptionist for missed calls.",
+      "Websites for US electrical contractors that show your license and bring in estimate requests: $799 setup, $49 a month. Optional AI receptionist for missed calls.",
     h1: ["Websites for", "electricians."],
     intro:
       "Homeowners want an electrician they can trust, not just the cheapest one. A clear, fast website that shows your license and your work helps you win the jobs you want. BuildrWeb builds these for US electricians, and adds an AI receptionist so calls are answered even when you are on site.",
@@ -115,7 +115,7 @@ export const TRADES: Trade[] = [
     label: "Roofers",
     title: "Website Design for Small Roofing Companies | BuildrWeb",
     description:
-      "Photo-led websites for small roofing companies: $499 setup, $49 a month. Show your work, collect estimate requests and add an AI receptionist for missed calls.",
+      "Photo-led websites for small roofing companies: $799 setup, $49 a month. Show your work, collect estimate requests and add an AI receptionist for missed calls.",
     h1: ["Websites for", "roofers."],
     intro:
       "A roof is a big, expensive decision. Homeowners want to see real work before they let someone climb up there. BuildrWeb builds photo-led, fast websites for small US roofing companies, and adds an AI receptionist so calls are answered while your crew is on a roof.",
@@ -146,7 +146,7 @@ export const TRADES: Trade[] = [
     label: "Waterproofing",
     title: "Waterproofing Contractor Website Design | BuildrWeb",
     description:
-      "Website design for basement waterproofing and foundation contractors: $499 setup, $49 a month. Explain the fix, collect estimate requests and catch missed calls.",
+      "Website design for basement waterproofing and foundation contractors: $799 setup, $49 a month. Explain the fix, collect estimate requests and catch missed calls.",
     h1: ["Websites for", "waterproofing."],
     intro:
       "A wet basement worries people, and most do not know what is causing it. A clear website that explains the problem and shows how you fix it helps them trust you. BuildrWeb builds these for US waterproofing and foundation contractors, and adds an AI receptionist so calls after a heavy rain do not go unanswered.",
@@ -174,7 +174,7 @@ export const TRADES: Trade[] = [
     label: "Remodelers",
     title: "Remodeler & Builder Website Design | BuildrWeb",
     description:
-      "Websites for remodelers and home builders that show finished projects and bring in estimate requests: $499 setup, $49 a month. Optional AI receptionist.",
+      "Websites for remodelers and home builders that show finished projects and bring in estimate requests: $799 setup, $49 a month. Optional AI receptionist.",
     h1: ["Websites for", "remodelers."],
     intro:
       "Homeowners spend a lot on remodeling, so they check a contractor carefully before getting in touch. A solid website with real projects, clear services and proof you are reliable helps you win bigger jobs. BuildrWeb builds these for US remodelers and builders, and adds an AI receptionist so calls are answered while you are on site.",
@@ -205,7 +205,7 @@ export const TRADES: Trade[] = [
     label: "Landscapers",
     title: "Websites for Landscapers & Landscape Designers | BuildrWeb",
     description:
-      "Image-led websites for landscapers and landscape designers: $499 setup, $49 a month. Show your yards, collect estimate requests and catch missed calls.",
+      "Image-led websites for landscapers and landscape designers: $799 setup, $49 a month. Show your yards, collect estimate requests and catch missed calls.",
     h1: ["Websites for", "landscapers."],
     intro:
       "Landscaping is a visual business. People choose a company by the yards they have seen. BuildrWeb builds fast websites for US landscapers and landscape designers that put your projects first, and adds an AI receptionist so calls are answered while you are on a job.",
@@ -236,7 +236,7 @@ export const TRADES: Trade[] = [
     label: "Locksmiths",
     title: "Locksmith Website Design & AI Receptionist | BuildrWeb",
     description:
-      "Websites for local locksmiths that look genuine next to lead-generation ads: $499 setup, $49 a month. Optional AI receptionist answers calls you miss.",
+      "Websites for local locksmiths that look genuine next to lead-generation ads: $799 setup, $49 a month. Optional AI receptionist answers calls you miss.",
     h1: ["Websites for", "locksmiths."],
     intro:
       "People who are locked out are stressed and wary of scams. A genuine local website with your name, license where your state requires one, and real photos helps you stand out. BuildrWeb builds these for US locksmiths, and adds an AI receptionist so a missed call does not become a lost job.",
@@ -267,7 +267,7 @@ export const TRADES: Trade[] = [
     label: "Dentists",
     title: "Dental Practice Website Design | BuildrWeb",
     description:
-      "Clear, fast websites for US dental practices with simple appointment requests: $499 setup, $49 a month. Treatment pages, local SEO basics and accessible design.",
+      "Clear, fast websites for US dental practices with simple appointment requests: $799 setup, $49 a month. Treatment pages, local SEO basics and accessible design.",
     h1: ["Websites for", "dentists."],
     intro:
       "Patients choose a dentist on trust and convenience. A calm, clear website that explains your treatments and makes it simple to ask for an appointment helps a new patient pick your practice. BuildrWeb builds these for US dental practices.",

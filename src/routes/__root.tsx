@@ -76,7 +76,7 @@ export const Route = createRootRoute({
               description: "Remote-first websites, AI voice agents and automations for US contractors and local service businesses",
               areaServed: { "@type": "Country", name: "United States" },
               knowsAbout: ["WordPress websites", "AI voice agents", "Business automation", "Local SEO"],
-              hasOfferCatalog: { "@type": "OfferCatalog", name: "Services", itemListElement: [{ "@type": "Offer", price: "499", priceCurrency: "USD", itemOffered: { "@type": "Service", name: "Contractor website design and setup" } }, ...["Website hosting and small changes", "AI Receptionist", "Business Automations", "Local SEO and Speed"].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } }))] },
+              hasOfferCatalog: { "@type": "OfferCatalog", name: "Services", itemListElement: [{ "@type": "Offer", price: "799", priceCurrency: "USD", itemOffered: { "@type": "Service", name: "Contractor website design and setup" } }, ...["Website hosting and small changes", "AI Receptionist", "Business Automations", "Local SEO and Speed"].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } }))] },
               sameAs: ["https://www.instagram.com/buildrweb_", "https://www.facebook.com/share/1EDkjiDMri/"],
             },
           ],

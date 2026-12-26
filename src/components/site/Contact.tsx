@@ -1,6 +1,6 @@
 import { useRef, useState, type ReactNode } from "react";
 import { useForm } from "react-hook-form";
-import { ArrowUpRight, Instagram, Loader2, Mail, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Instagram, Loader2, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { gsap, EASE_OUT, useScrollFx } from "@/lib/motion";
 import { SectionIntro } from "./primitives";
@@ -8,7 +8,7 @@ import { SectionIntro } from "./primitives";
 type FormValues = { name: string; email: string; phone?: string; need: string; trade: string; message: string; _gotcha?: string };
 const FORM_ENDPOINT = "https://formspree.io/f/xvzjlaqd";
 const TRADES = ["Plumber", "Electrician", "Roofer", "Waterproofing", "HVAC", "Remodeler / Builder", "Landscaper", "Locksmith", "Dentist", "Restaurant", "Real Estate Agent", "Other"];
-const METHODS = [{ Icon: Mail, label: "hello@buildrweb.com", href: "mailto:hello@buildrweb.com" }, { Icon: MessageCircle, label: "Chat on WhatsApp", href: "https://wa.me/447916999893" }, { Icon: Instagram, label: "@buildrweb_", href: "https://www.instagram.com/buildrweb_" }];
+const METHODS = [{ Icon: Mail, label: "hello@buildrweb.com", href: "mailto:hello@buildrweb.com" }, { Icon: Instagram, label: "@buildrweb_", href: "https://www.instagram.com/buildrweb_" }];
 const controlClass = "peer w-full border-0 border-b border-border bg-transparent px-0 pt-6 pb-3 text-sm text-foreground outline-none transition-colors placeholder:text-transparent focus:border-primary";
 
 function Field({ id, label, error, children }: { id: string; label: string; error?: string | undefined; children: ReactNode }) {
@@ -75,7 +75,7 @@ export function Contact() {
                 <Field id="need" label="What do you need?" error={errors.need?.message}><select id="need" className={controlClass} defaultValue="" {...register("need", { required: "Please select what you need" })}><option value="" disabled>Select a service</option>{["Website", "AI Receptionist", "Automation", "All of the above"].map((need) => <option key={need} value={need}>{need}</option>)}</select></Field>
                 <Field id="trade" label="Your business type" error={errors.trade?.message}><select id="trade" className={controlClass} defaultValue="" {...register("trade", { required: "Please select your business type" })}><option value="" disabled>Select your business type</option>{TRADES.map((trade) => <option key={trade} value={trade}>{trade}</option>)}</select></Field>
                 <div className="md:col-span-2"><Field id="message" label="Project details" error={errors.message?.message}><textarea id="message" rows={4} placeholder="Project details" className={`${controlClass} resize-none`} {...register("message", { required: "Please add a short message" })} /></Field></div>
-                {status === "error" ? <div role="alert" className="border border-primary p-4 text-xs leading-6 text-primary md:col-span-2"><p>Your message could not be sent. {detail}</p><p className="mt-2">Please email us directly at <a href="mailto:hello@buildrweb.com" className="underline">hello@buildrweb.com</a> or message us on WhatsApp.</p></div> : null}
+                {status === "error" ? <div role="alert" className="border border-primary p-4 text-xs leading-6 text-primary md:col-span-2"><p>Your message could not be sent. {detail}</p><p className="mt-2">Please email us directly at <a href="mailto:hello@buildrweb.com" className="underline">hello@buildrweb.com</a>.</p></div> : null}
                 <Button data-submit type="submit" disabled={status === "loading"} className="button-primary h-auto rounded-none shadow-none whitespace-normal md:col-span-2">{status === "loading" ? <>Sending <Loader2 size={15} className="animate-spin" /></> : <>Send inquiry <ArrowUpRight size={15} /></>}</Button>
               </form>
             )}

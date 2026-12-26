@@ -18,7 +18,7 @@ import heroMd from "@/assets/hero-1366.webp";
 import heroXs from "@/assets/hero-640.webp";
 
 const TITLE = "Contractor Websites & AI Receptionist | BuildrWeb";
-const DESCRIPTION = "Websites for US contractors from $499 setup and $49 a month, plus an AI receptionist that answers missed calls for plumbers, roofers and electricians.";
+const DESCRIPTION = "Websites for US contractors from $799 setup and $49 a month, plus an AI receptionist that answers missed calls for plumbers, roofers and electricians.";
 const OG = "https://buildrweb.com/og-image.jpg";
 
 export const Route = createFileRoute("/")({

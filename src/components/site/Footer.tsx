@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, MessageCircle } from "lucide-react";
+import { Facebook, Instagram } from "lucide-react";
 import logo from "@/assets/logo.webp";
 import wordmark from "@/assets/wordmark.webp";
 import { gsap, useScrollFx } from "@/lib/motion";
@@ -9,7 +9,7 @@ import { TRADES } from "@/lib/trades";
 const LINKS = [{ label: "Services", href: "/#services" }, { label: "Our Work", href: "/#work" },
   { label: "Automations", href: "/#automations" }, { label: "Why Us", href: "/#why" }, { label: "Pricing", href: "/#pricing" }, { label: "Process", href: "/#process" }, { label: "Contact", href: "/#contact" }];
 const TRADE_LINKS = [...TRADES.map((t) => ({ label: t.label, href: `/${t.slug}` })), { label: "Blog", href: "/blog" }];
-const SOCIALS = [{ label: "Instagram", href: "https://www.instagram.com/buildrweb_", Icon: Instagram }, { label: "WhatsApp", href: "https://wa.me/447916999893", Icon: MessageCircle }, { label: "Facebook", href: "https://www.facebook.com/share/1EDkjiDMri/", Icon: Facebook }];
+const SOCIALS = [{ label: "Instagram", href: "https://www.instagram.com/buildrweb_", Icon: Instagram }, { label: "Facebook", href: "https://www.facebook.com/share/1EDkjiDMri/", Icon: Facebook }];
 
 export function Footer() {
   const ref = useRef<HTMLElement>(null);

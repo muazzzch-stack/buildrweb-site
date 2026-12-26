@@ -17,12 +17,12 @@ export const SECTIONS: PrivacySection[] = [
       "We are a remote company, not a local one. We do not operate a physical office, shop front or studio that clients can visit. All of our work, including discovery, design, development, configuration of voice agents and automations, testing, handover and ongoing support, is carried out online and delivered remotely to clients in the United States. We are based in Lahore, Pakistan, outside the United States. Section 14 explains where personal information is processed.",
       "We decide how personal information is used for our own website, inquiries, clients and marketing. When we handle information for a client through a website, voice agent or automation we build, we act on that client's behalf as its service provider (see sections 2 and 8). Our privacy contact is:",
     ],
-    bullets: ["Email: hello@buildrweb.com", "WhatsApp: +44 7916 999893", "Website: https://buildrweb.com"],
+    bullets: ["Email: hello@buildrweb.com", "Website: https://buildrweb.com"],
   },
   {
     title: "Scope and Who Is Responsible for What",
     paragraphs: [
-      "This policy covers personal information collected through buildrweb.com, our contact form, email, WhatsApp and social media, and information we handle while building and running websites, AI voice agents and automations. The table below shows our role in each situation.",
+      "This policy covers personal information collected through buildrweb.com, our contact form, email and social media, and information we handle while building and running websites, AI voice agents and automations. The table below shows our role in each situation.",
     ],
     table: [
       ["You visit buildrweb.com or contact us", "We are responsible for your information. This policy is your privacy notice."],
@@ -40,7 +40,7 @@ export const SECTIONS: PrivacySection[] = [
     paragraphs: ["We collect only what we need to answer inquiries and run our own business. Depending on how you interact with us, this may include:"],
     bullets: [
       "Contact form data: your full name, email address, phone number (optional), what you need (website, AI voice agent, automation or all), your trade or business type, and the message you write. These are sent to us by Formspree.",
-      "Direct communications: the content and metadata of emails, WhatsApp messages, Instagram or Facebook messages, calls and video meetings you have with us, including attachments, screenshots and links you send.",
+      "Direct communications: the content and metadata of emails, Instagram or Facebook messages, calls and video meetings you have with us, including attachments, screenshots and links you send.",
       "Technical data: IP address, browser and device type, operating system, referring page, pages requested and timestamps, recorded in server and CDN logs by our hosting provider and used for security, reliability and abuse prevention.",
       "Business information you volunteer: trading name, service area, existing website address, branding, Google Business Profile details and the services you offer.",
     ],
@@ -124,7 +124,7 @@ export const SECTIONS: PrivacySection[] = [
       "We keep the data confidential, restrict access to people who need it, and apply the security measures in section 18.",
       "We use sub-processors only as listed in section 13 and flow the same data protection obligations down to them.",
       "We help the client respond to access, deletion, correction and objection requests, and we tell the client promptly if we receive one directly. We will not respond on the client’s behalf unless instructed.",
-      "We notify the client without undue delay, and in any event within 48 hours of confirmation, of a personal data breach affecting its data.",
+      "We notify the client without undue delay of a personal data breach affecting its data.",
       "At the end of the engagement we delete or return the data at the client’s choice, unless the law requires us to keep it.",
     ],
     closing: ["If you are a customer of one of our clients and want to exercise your rights, please contact that business directly. If you cannot identify it, email us and we will help."],
@@ -156,7 +156,7 @@ export const SECTIONS: PrivacySection[] = [
       "Disclosure: voice agents are set up to tell callers at the start of the call that they are speaking with an AI assistant, and, where recording or transcription is on, that the call may be recorded. A caller can ask to speak to a person or to leave a message for one.",
       "Purpose limits: AI output is used to book, route, remind and summarise. It is not used for decisions that produce legal or similarly significant effects on someone, such as refusing a service on its own, credit, employment or insurance decisions.",
       "Lead scoring: where an automation labels an inquiry hot, warm or cold, the label only decides who is alerted first and how quickly the business follows up. A person at the business reviews and decides what to do.",
-      "Human oversight: clients receive transcripts, summaries and alerts so that people review what the AI captured. We test every agent and workflow before go-live.",
+      "Human oversight: clients receive transcripts, summaries and alerts so that people review what the AI captured. We aim to test each agent and workflow before go-live.",
       "Accuracy: speech recognition and language models can make mistakes, mishear names or numbers and misunderstand context. Agents are configured to confirm key details (for example phone numbers, dates and addresses) back to the caller.",
       "Model providers: transcripts and prompts are sent to the AI providers listed in section 13 to produce replies. Where the provider offers the setting, we choose options that do not use your data to train its general models. Providers’ own terms apply to what they do.",
       "We do not put customer personal data into general-purpose AI chat assistants for convenience. AI-assisted tools we use for design and code work are given project content and configuration, not your customers’ records.",
@@ -206,14 +206,14 @@ export const SECTIONS: PrivacySection[] = [
       ["Google Workspace: Gmail, Google Sheets, Google Calendar, Google Drive and Docs", "Send confirmation and reminder emails, store bookings and leads in spreadsheets, create calendar events and share project files."],
       ["Google Search Console, Analytics, Tag Manager and Business Profile", "Used only where a client asks us to set up or review search visibility, tracking or local listings."],
       ["Zoho Mail", "Business email for hello@buildrweb.com, including message content and contact details."],
-      ["WhatsApp, Instagram and Facebook (Meta)", "Messaging and social inboxes used to talk to clients and prospects, and, where the client requests, WhatsApp Business messaging in an automation."],
+      ["Instagram and Facebook (Meta)", "Messaging and social inboxes used to talk to clients and prospects, and, where the client requests, WhatsApp Business messaging in an automation."],
       ["Notion and similar workspace, CRM or project tools", "Hold our project notes, client records and outreach tracking, and client CRM records where we maintain them."],
       ["Apollo.io and similar business-data providers", "Provide publicly sourced business contact data used for our outreach (see section 15)."],
       ["Payment and invoicing services (bank transfer, PayPal, Stripe, Fiverr)", "Take or record payments and issue invoices. They process payment details under their own policies; we do not see or store card numbers."],
       ["AI-assisted design and development tools", "Used by us for layouts, code and copy. They are given project content and configuration, not your customers’ personal data."],
     ],
     closing: [
-      "Fonts on buildrweb.com are served from our own server, not from Google Fonts. Social, WhatsApp and Instagram buttons are plain links and set no tracking of their own until you click through.",
+      "Fonts on buildrweb.com are served from our own server, not from Google Fonts. Social media buttons are plain links and set no tracking of their own until you click through.",
     ],
   },
   {
@@ -248,14 +248,14 @@ export const SECTIONS: PrivacySection[] = [
     bullets: [
       "Only minimal technical items needed for the site to work are stored.",
       "Fonts are hosted on our own server.",
-      "Links to WhatsApp, Instagram and Facebook do not load their trackers until you click them.",
+      "Links to Instagram and Facebook do not load their trackers until you click them.",
       "Do Not Track and Global Privacy Control: because we do not track you across sites or sell or share your information for advertising, the site behaves the same whether or not your browser sends these signals.",
       "If we later add analytics, we will update this policy and follow any consent or opt-out rules that apply.",
     ],
   },
   {
     title: "How Long We Keep Data",
-    paragraphs: ["We keep personal data only as long as needed for the purpose it was collected, then securely delete or anonymize it. Where a client controls the data, the client’s instruction on retention prevails, within these default limits:"],
+    paragraphs: ["We keep personal data only as long as needed for the purpose it was collected, then delete or anonymize it. Where a client controls the data, the client’s instructions apply. These are our usual targets, and some providers or legal duties may require a different period:"],
     table: [
       ["Inquiries that do not become projects", "Up to 12 months, so we can follow up if you return, then deleted."],
       ["Client project data (correspondence, files, deliverables)", "For the project, then up to 7 years to meet record-keeping rules and handle warranty or dispute matters."],
@@ -273,15 +273,15 @@ export const SECTIONS: PrivacySection[] = [
   },
   {
     title: "How We Protect Data",
-    paragraphs: ["Operating remotely means security is central to how we work rather than something handled at an office door:"],
+    paragraphs: ["No system is completely secure, and we cannot guarantee security. Operating remotely means security is central to how we work rather than something handled at an office door:"],
     bullets: [
       "Access to project data is limited to the people working on the project and the client’s own users.",
-      "Devices used for client work use strong passwords, full-disk encryption, a lock screen and up-to-date security patches.",
-      "We use password managers, two-factor authentication and unique credentials for each service.",
+      "We aim to keep devices used for client work locked with a password and up to date.",
+      "We aim to use unique passwords and two-factor authentication where a service offers it.",
       "We use reputable cloud services with encryption in transit and at rest, and with access logging.",
       "Customer data is kept inside the client’s or provider’s systems wherever possible rather than being copied to local files or email attachments.",
-      "Voice agents and automations are tested with dummy data before they go live, and we keep run logs only as long as needed to fix problems.",
-      "We review our tools and access lists regularly and remove access that is no longer needed.",
+      "We aim to test voice agents and automations with sample data before they go live, and we keep run logs only as long as needed to fix problems.",
+      "We remove access that we no longer need.",
       "If a security breach affects your personal information, we will notify you and any authority as the law requires.",
     ],
   },
@@ -318,13 +318,13 @@ export const SECTIONS: PrivacySection[] = [
       "Appeal: if we decline a request, reply and ask us to review it.",
     ],
     closing: [
-      "Email hello@buildrweb.com. We will verify your identity where needed and respond within 45 days, or tell you if the law allows more time. An authorized agent may ask for you with your written permission. If your request concerns a client's system, we will refer you to that client.",
+      "Email hello@buildrweb.com. We will verify your identity where needed and respond within the time the law requires. An authorized agent may ask for you with your written permission. If your request concerns a client's system, we will refer you to that client.",
     ],
   },
   {
     title: "Data Breaches",
     paragraphs: [
-      "We keep a record of security incidents involving personal information. If a breach affects information we control, we will notify affected people and any authority as the law requires. If it affects a client's data, we will tell the client without undue delay, and within 48 hours of confirming it, so it can meet its own duties.",
+      "We keep a record of security incidents involving personal information. If a breach affects information we control, we will notify affected people and any authority as the law requires. If it affects a client's data, we will tell the client without undue delay, so it can meet its own duties.",
     ],
   },
   {
@@ -341,7 +341,7 @@ export const SECTIONS: PrivacySection[] = [
   {
     title: "Contacting Us",
     paragraphs: ["For any question about this policy, your data, or to exercise your rights, contact us:"],
-    bullets: ["Email: hello@buildrweb.com", "Phone: +44 7916 999893", "Web: https://buildrweb.com"],
+    bullets: ["Email: hello@buildrweb.com", "Web: https://buildrweb.com"],
     closing: ["Because we are a remote business, all contact and service delivery is handled digitally. We do not accept visitors at any premises."],
   },
 ];

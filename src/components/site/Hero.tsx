@@ -38,7 +38,7 @@ export function Hero() {
             </h1>
           </div>
           <div className="hero-fade border-l border-border pl-6" style={{ animationDelay: ".55s" }}>
-            <p className="text-[15px] leading-7 text-muted-foreground">We build fast websites and AI receptionists that answer calls when you cannot. Websites are $499 setup and $49 a month.</p>
+            <p className="text-[15px] leading-7 text-muted-foreground">We build fast websites and AI receptionists that answer calls when you cannot. Websites are $799 setup and $49 a month.</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:flex-col"><MagneticLink href="#contact">Get started <ArrowUpRight size={15} /></MagneticLink><MagneticLink href="#automations" variant="ghost">See the demos</MagneticLink></div>
           </div>
         </div>

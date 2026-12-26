@@ -48,7 +48,7 @@ export const POSTS: Post[] = [
     blocks: [
       { p: ["Prices vary a lot, and it is not always clear what you are paying for. Here is a plain guide."] },
       { h2: "The three usual routes", p: ["Ask for a written price with any of them."], list: ["Website builders: low monthly fee, but you do the writing, photos and setup yourself.", "Freelancers and small studios: price depends on design and number of pages.", "Larger agencies: often a higher monthly commitment than a small roofer needs."] },
-      { h2: "What we charge", p: ["BuildrWeb charges $499 once for setup and $49 a month for hosting and small changes. An AI receptionist is $99 a month extra with 200 minutes included, then $0.35 per extra minute."] },
+      { h2: "What we charge", p: ["BuildrWeb charges $799 once for setup and $49 a month for hosting and small changes. An AI receptionist is $99 a month extra with 200 minutes included, then $0.35 per extra minute."] },
       { h2: "Costs people forget", p: ["Ask about these before you agree to anything:"], list: ["Domain renewal.", "Whether edits cost extra.", "Whether the site is built for local search.", "Whether you can take your site elsewhere if you leave.", "Page speed, since a slow site loses visitors."] },
     ],
   },

@@ -2,7 +2,7 @@
 
 > Remote-first studio building fast websites, AI voice agents and business automations for US contractors and local service businesses, including plumbers, electricians, roofers, waterproofing contractors, remodelers, landscapers, locksmiths and dentists.
 
-Prices: website setup $499 once, hosting and small changes $49 a month, AI receptionist $99 a month extra with 200 minutes included, then $0.35 per extra minute.
+Prices: website setup $799 once, hosting and small changes $49 a month, AI receptionist $99 a month extra with 200 minutes included, then $0.35 per extra minute.
 
 BuildrWeb builds WordPress websites, AI receptionists that answer calls, and automations that confirm bookings, send reminders and follow up on inquiries. Sample websites and automation demos on the site are fictional concepts, not client work.
 
