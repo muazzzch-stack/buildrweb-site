@@ -1,6 +1,6 @@
 import { useRef, useState, type ReactNode } from "react";
 import { useForm } from "react-hook-form";
-import { ArrowUpRight, Instagram, Loader2, Mail } from "lucide-react";
+import { ArrowUpRight, Loader2, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { gsap, EASE_OUT, useScrollFx } from "@/lib/motion";
 import { SectionIntro } from "./primitives";
@@ -8,7 +8,7 @@ import { SectionIntro } from "./primitives";
 type FormValues = { name: string; email: string; phone?: string; need: string; trade: string; message: string; _gotcha?: string };
 const FORM_ENDPOINT = "https://formspree.io/f/xvzjlaqd";
 const TRADES = ["Plumber", "Electrician", "Roofer", "Waterproofing", "HVAC", "Remodeler / Builder", "Landscaper", "Locksmith", "Dentist", "Restaurant", "Real Estate Agent", "Other"];
-const METHODS = [{ Icon: Mail, label: "hello@buildrweb.com", href: "mailto:hello@buildrweb.com" }, { Icon: Instagram, label: "@buildrweb_", href: "https://www.instagram.com/buildrweb_" }];
+const METHODS = [{ Icon: Mail, label: "hello@buildrweb.com", href: "mailto:hello@buildrweb.com" }];
 const controlClass = "peer w-full border-0 border-b border-border bg-transparent px-0 pt-6 pb-3 text-sm text-foreground outline-none transition-colors placeholder:text-transparent focus:border-primary";
 
 function Field({ id, label, error, children }: { id: string; label: string; error?: string | undefined; children: ReactNode }) {
@@ -57,7 +57,7 @@ export function Contact() {
   return (
     <section ref={ref} id="contact" className="section-y border-t border-border">
       <div className="container-x">
-        <SectionIntro index="08 / 08" label="Start a project" variant="rise" title={[{ text: "Let's build your" }, { text: "system.", tone: "primary" }]} copy="Tell us about your business and the website, AI receptionist or automations you need. We reply within one working day." />
+        <SectionIntro index="08 / 08" label="Start a project" variant="rise" title={[{ text: "Let's build your" }, { text: "system.", tone: "primary" }]} copy="Tell us about your business and the website, AI receptionist or automations you need. We reply within one business day." />
         <div className="mt-20 grid gap-16 lg:grid-cols-[.75fr_1.25fr]">
           <div>
             <p className="font-display text-2xl uppercase">Prefer a direct line?</p>
@@ -65,7 +65,7 @@ export function Contact() {
           </div>
           <div data-panel className="glass relative p-6 md:p-10">
             {status === "success" ? (
-              <div className="swap-in flex min-h-96 flex-col justify-center"><p className="font-mono text-[10px] uppercase tracking-[.16em] text-primary">Message received</p><h3 className="mt-6 font-display text-4xl uppercase md:text-6xl">Thank you.</h3><p className="mt-5 text-muted-foreground">Thank you for getting in touch. We will reply within one working day.</p></div>
+              <div className="swap-in flex min-h-96 flex-col justify-center"><p className="font-mono text-[10px] uppercase tracking-[.16em] text-primary">Message received</p><h3 className="mt-6 font-display text-4xl uppercase md:text-6xl">Thank you.</h3><p className="mt-5 text-muted-foreground">Thank you for getting in touch. We will reply within one business day.</p></div>
             ) : (
               <form onSubmit={handleSubmit(onSubmit)} className="grid gap-9 md:grid-cols-2" noValidate>
                 <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 opacity-0" {...register("_gotcha")} />

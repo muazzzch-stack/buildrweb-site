@@ -45,6 +45,7 @@ export function Services() {
           {TRADES.map((t, i) => (
             <span key={t.slug}>{i > 0 ? ", " : ""}<a href={`/${t.slug}`} className="text-primary hover:underline">{t.plural}</a></span>
           ))}
+          , and many others.
         </p>
       </div>
     </section>

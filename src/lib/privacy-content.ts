@@ -300,6 +300,10 @@ export const SECTIONS: PrivacySection[] = [
     ],
   },
   {
+    title: "Payment Terms",
+    paragraphs: ["A 50% upfront payment is required before the start of work. We begin your project once that payment is received."],
+  },
+  {
     title: "Children",
     paragraphs: ["Our services are for businesses. We do not knowingly collect personal data from anyone under 16 for our own purposes. If a child’s data reaches us through a client’s system, for example a family booking, we process it only on the client’s instructions. If you think a child has given us data directly, email hello@buildrweb.com and we will delete it."],
   },

@@ -3,7 +3,7 @@ import { useCountUp } from "react-countup";
 import { useInView } from "react-intersection-observer";
 import { gsap, EASE_OUT, useScrollFx } from "@/lib/motion";
 
-const STATS = [{ end: 14, suffix: "d", decimals: 0, label: "Days to launch", note: "Typical website timeline, brief to live" }, { end: 24, suffix: "/7", decimals: 0, label: "Call answering", note: "AI voice agents that pick up when you cannot" }, { end: 95, suffix: "+", decimals: 0, label: "PageSpeed target", note: "Performance goal on every website we build" }, { end: 3, suffix: "", decimals: 0, label: "Services, one system", note: "Websites, AI voice agents and automations" }];
+const STATS = [{ end: 7, suffix: "d", decimals: 0, label: "Days to launch", note: "Typical website timeline, brief to live" }, { end: 24, suffix: "/7", decimals: 0, label: "Call answering", note: "AI voice agents that pick up when you cannot" }, { end: 95, suffix: "+", decimals: 0, label: "PageSpeed target", note: "Performance goal on every website we build" }, { end: 3, suffix: "", decimals: 0, label: "Services, one system", note: "Websites, AI voice agents and automations" }];
 
 function Value({ end, suffix, decimals, active }: { end: number; suffix: string; decimals: number; active: boolean }) {
   const ref = useRef<HTMLSpanElement>(null);

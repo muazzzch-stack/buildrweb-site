@@ -22,6 +22,8 @@ export const PRICES = {
   voice: "$99",
   minutes: "200",
   extraMinute: "$0.35",
+  automation: "$199",
+  automationMinute: "$0.45",
 };
 
 const DEMO_NOTE = "The demo website is a concept to show what we build. It is not a real company.";
@@ -29,7 +31,7 @@ const DEMO_NOTE = "The demo website is a concept to show what we build. It is no
 const commonFaqs = (singular: string, plural: string): Trade["faqs"] => [
   {
     q: `How much does a ${singular} website cost?`,
-    a: `${PRICES.setup} once for setup, then ${PRICES.monthly} a month for hosting and small changes. An AI receptionist is an extra ${PRICES.voice} a month with ${PRICES.minutes} minutes included, then ${PRICES.extraMinute} per extra minute. Automations are quoted separately before we start.`,
+    a: `${PRICES.setup} once for setup, then ${PRICES.monthly} a month for hosting, maintenance and small changes. An AI receptionist is an extra ${PRICES.voice} a month with ${PRICES.minutes} minutes included, then ${PRICES.extraMinute} per extra minute. AI automations are ${PRICES.automation} a month plus a setup fee, then ${PRICES.automationMinute} per extra minute.`,
   },
   {
     q: "Will my website show up on Google right away?",

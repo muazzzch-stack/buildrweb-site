@@ -33,7 +33,7 @@ export function Footer() {
         <div><p className="label-eyebrow">Websites for</p><ul className="mt-7 space-y-3">{TRADE_LINKS.map((link) => <li key={link.href}><a href={link.href} className="footer-link inline-block text-sm text-muted-foreground"><span>{link.label}</span><span aria-hidden>{link.label}</span></a></li>)}</ul></div>
         <div><p className="label-eyebrow">Connect</p><div className="mt-7 flex gap-2">{SOCIALS.map(({ label, href, Icon }) => <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="grid h-11 w-11 place-items-center border border-border text-muted-foreground transition-colors hover:border-primary hover:text-primary"><Icon size={16} /></a>)}</div><p className="mt-7 font-mono text-[10px] uppercase tracking-[.14em] text-faint">US contractors &amp; local services<br />Remote-first studio</p></div>
       </div>
-      <div className="container-x relative flex flex-col gap-2 border-t border-border py-6 font-mono text-[10px] uppercase tracking-[.14em] text-faint md:flex-row md:justify-between"><p>© 2026 BuildrWeb. All rights reserved.</p><p>Serving US businesses</p></div>
+      <div className="container-x relative flex flex-col gap-2 border-t border-border py-6 font-mono text-[10px] uppercase tracking-[.14em] text-faint md:flex-row md:justify-between"><p>© 2027 BuildrWeb. All rights reserved.</p><p>Serving US businesses</p></div>
     </footer>
   );
 }

@@ -8,7 +8,7 @@ import heroMd from "@/assets/hero-1366.webp";
 import heroXs from "@/assets/hero-640.webp";
 
 const TRADES = ["Plumbers", "Electricians", "Roofers", "HVAC Contractors", "Waterproofing", "Remodelers", "Builders", "Landscapers", "Locksmiths", "Dentists", "Restaurants", "Real Estate Agents"];
-const METRICS = [{ value: "14 days", label: "Typical launch" }, { value: "24/7", label: "Call answering" }, { value: "95+", label: "PageSpeed target" }];
+const METRICS = [{ value: "7 days", label: "Typical launch" }, { value: "24/7", label: "Call answering" }, { value: "95+", label: "PageSpeed target" }];
 
 export function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -38,7 +38,7 @@ export function Hero() {
             </h1>
           </div>
           <div className="hero-fade border-l border-border pl-6" style={{ animationDelay: ".55s" }}>
-            <p className="text-[15px] leading-7 text-muted-foreground">We build fast websites and AI receptionists that answer calls when you cannot. Websites are $799 setup and $49 a month.</p>
+            <p className="text-[15px] leading-7 text-muted-foreground">We build fast websites and AI receptionists that answer calls when you cannot.</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:flex-col"><MagneticLink href="#contact">Get started <ArrowUpRight size={15} /></MagneticLink><MagneticLink href="#automations" variant="ghost">See the demos</MagneticLink></div>
           </div>
         </div>
