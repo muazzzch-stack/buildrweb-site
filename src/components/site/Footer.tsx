@@ -7,7 +7,7 @@ import { gsap, useScrollFx } from "@/lib/motion";
 import { TRADES } from "@/lib/trades";
 
 const LINKS = [{ label: "Services", href: "/#services" }, { label: "Our Work", href: "/#work" },
-  { label: "Automations", href: "/#automations" }, { label: "Why Us", href: "/#why" }, { label: "Pricing", href: "/#pricing" }, { label: "Process", href: "/#process" }, { label: "Contact", href: "/#contact" }];
+  { label: "Automations", href: "/#automations" }, { label: "Why Us", href: "/#why" }, { label: "Process", href: "/#process" }, { label: "Contact", href: "/#contact" }];
 const TRADE_LINKS = [...TRADES.map((t) => ({ label: t.label, href: `/${t.slug}` })), { label: "Blog", href: "/blog" }];
 const SOCIALS = [{ label: "Instagram", href: "https://www.instagram.com/buildrweb_", Icon: Instagram }, { label: "Facebook", href: "https://www.facebook.com/share/1EDkjiDMri/", Icon: Facebook }];
 

@@ -19,7 +19,7 @@ export function Founder() {
   return (
     <section ref={ref} className="section-y">
       <div className="container-x">
-        <SectionIntro index="07 / 08" label="The founder" variant="blur" title={[{ text: "Built by a founder" }, { text: "you deal with directly.", tone: "stroke" }]} />
+        <SectionIntro index="06 / 07" label="The founder" variant="blur" title={[{ text: "Built by a founder" }, { text: "you deal with directly.", tone: "stroke" }]} />
         <div className="mt-20 grid gap-12 lg:grid-cols-[.75fr_1.25fr]">
           <div data-founder-mark className="founder-mark relative aspect-[4/5] max-w-md overflow-hidden border border-border"><img data-founder-photo src={founder} alt="Muaz, founder of BuildrWeb" width={800} height={868} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full scale-[1.12] object-cover object-[50%_20%]" /><span aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" /><span className="absolute bottom-4 left-4 font-mono text-[10px] uppercase tracking-[.16em] text-foreground">Muaz / Founder</span></div>
           <div className="flex flex-col justify-center">

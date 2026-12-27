@@ -129,7 +129,7 @@ export function TradePage({ trade }: { trade: Trade }) {
             <h2 className="font-display text-3xl uppercase leading-tight md:text-5xl">Ready for more {trade.singular} jobs?</h2>
             <p className="mt-4 max-w-xl text-sm leading-6 text-muted-foreground">Tell us about your business and the area you cover. We usually reply within one business day.</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="/#contact" className="button-primary">Start a project</a>
+              <a href="/#contact" className="button-primary">Get your free estimate</a>
               <a href="mailto:hello@buildrweb.com" className="button-ghost">hello@buildrweb.com</a>
             </div>
           </section>

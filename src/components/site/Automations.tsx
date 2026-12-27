@@ -70,7 +70,7 @@ export function Automations() {
   return (
     <section ref={ref} id="automations" className="section-y border-b border-border">
       <div className="container-x">
-        <SectionIntro index="03 / 08" label="Automations" variant="blur" title={[{ text: "Automations in" }, { text: "action.", tone: "primary" }]} copy="Example workflows that run behind the scenes after a call or request. Sample demos for fictional businesses." />
+        <SectionIntro index="03 / 07" label="Automations" variant="blur" title={[{ text: "Automations in" }, { text: "action.", tone: "primary" }]} copy="Example workflows that run behind the scenes after a call or request. Sample demos for fictional businesses." />
         <div className="mt-20 grid gap-5 lg:grid-cols-3">
           {DEMOS.map((demo) => (
             <div key={demo.filename} data-card className="min-w-0">

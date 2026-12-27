@@ -31,7 +31,7 @@ export function Process() {
   return (
     <section ref={ref} id="process" className="section-y overflow-hidden border-y border-border bg-secondary/40">
       <div className="container-x">
-        <SectionIntro index="06 / 08" label="The process" variant="scale" copy="Your website typically goes live within 7 days, with the voice agent and automations added from week 3." title={[{ text: "From brief to live" }, { text: "and connected.", tone: "primary" }]} />
+        <SectionIntro index="05 / 07" label="The process" variant="scale" copy="Your website typically goes live within 7 days, with the voice agent and automations added from week 3." title={[{ text: "From brief to live" }, { text: "and connected.", tone: "primary" }]} />
         <ol data-steps className="relative mt-20 grid gap-0 md:grid-cols-4">
           <span aria-hidden className="absolute top-8 right-[12%] left-[12%] hidden h-px bg-border md:block" />
           <span aria-hidden data-step-line className="absolute top-8 right-[12%] left-[12%] hidden h-px bg-primary md:block" />

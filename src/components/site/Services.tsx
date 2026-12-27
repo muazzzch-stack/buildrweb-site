@@ -29,7 +29,7 @@ export function Services() {
   return (
     <section ref={ref} id="services" className="section-y">
       <div className="container-x">
-        <SectionIntro index="01 / 08" label="Capabilities" variant="rise" title={[{ text: "Websites, voice and automation," }, { text: "engineered to work together.", tone: "stroke" }]} copy="Fast websites, AI voice agents and connected automations for US contractors and local service businesses. One system to capture requests, answer calls and follow up." />
+        <SectionIntro index="01 / 07" label="Capabilities" variant="rise" title={[{ text: "Websites, voice and automation," }, { text: "engineered to work together.", tone: "stroke" }]} copy="Fast websites, AI voice agents and connected automations for US contractors and local service businesses. One system to capture requests, answer calls and follow up." />
         <div className="mt-20 border-t border-border">
           {SERVICES.map(({ n, Icon, title, body, tag }) => (
             <article key={title} data-service className="group grid gap-6 border-b border-border py-9 transition-colors hover:bg-card/50 md:grid-cols-[80px_1fr_1fr_auto] md:items-center md:px-5">

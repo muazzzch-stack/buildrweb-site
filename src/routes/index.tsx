@@ -9,7 +9,6 @@ import { Showroom } from "@/components/site/Showroom";
 import { Automations } from "@/components/site/Automations";
 import { WhyUs } from "@/components/site/WhyUs";
 import { Process } from "@/components/site/Process";
-import { Pricing } from "@/components/site/Pricing";
 import { Founder } from "@/components/site/Founder";
 import { Contact } from "@/components/site/Contact";
 import heroLg from "@/assets/hero-1920.webp";
@@ -58,7 +57,6 @@ function Index() {
         <Showroom />
         <Automations />
         <WhyUs />
-        <Pricing />
         <Process />
         <Founder />
         <Contact />

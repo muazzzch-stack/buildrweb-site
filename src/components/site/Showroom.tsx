@@ -83,7 +83,7 @@ export function Showroom() {
     return (
       <section ref={ref} id="work" className="section-y border-y border-border bg-secondary/40">
         <div className="container-x">
-          <SectionIntro index="02 / 08" label="Sample websites" title={TITLE} copy={COPY} />
+          <SectionIntro index="02 / 07" label="Sample websites" title={TITLE} copy={COPY} />
           <div className="mt-20 grid gap-5 md:grid-cols-2">
             {SYSTEMS.map((system) => (
               <a key={system.title} href={system.href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${system.title} live website`} className="group block border border-border bg-card">
@@ -102,7 +102,7 @@ export function Showroom() {
       <div data-stack-pin className="relative h-[100svh] overflow-hidden">
         <div className="container-x grid h-full grid-rows-[auto_minmax(0,1fr)_auto] gap-4 pt-24 pb-6 lg:grid-cols-[.78fr_1.22fr] lg:grid-rows-[1fr_1fr] lg:gap-x-12 lg:gap-y-0 lg:pt-28 lg:pb-10">
           <div className="lg:col-start-1 lg:row-start-1 lg:self-end">
-            <SectionIntro compact index="02 / 08" label="Sample websites" title={TITLE} variant="tilt" />
+            <SectionIntro compact index="02 / 07" label="Sample websites" title={TITLE} variant="tilt" />
             <p className="mt-5 hidden max-w-md text-sm leading-7 text-muted-foreground lg:block">{COPY}</p>
           </div>
 

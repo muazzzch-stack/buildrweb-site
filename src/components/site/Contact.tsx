@@ -57,7 +57,7 @@ export function Contact() {
   return (
     <section ref={ref} id="contact" className="section-y border-t border-border">
       <div className="container-x">
-        <SectionIntro index="08 / 08" label="Start a project" variant="rise" title={[{ text: "Let's build your" }, { text: "system.", tone: "primary" }]} copy="Tell us about your business and the website, AI receptionist or automations you need. We reply within one business day." />
+        <SectionIntro index="07 / 07" label="Free estimate" variant="rise" title={[{ text: "Get your free" }, { text: "estimate.", tone: "primary" }]} copy="Tell us about your business and the website, AI receptionist or automations you need. We reply within one business day." />
         <div className="mt-20 grid gap-16 lg:grid-cols-[.75fr_1.25fr]">
           <div>
             <p className="font-display text-2xl uppercase">Prefer a direct line?</p>
@@ -76,7 +76,7 @@ export function Contact() {
                 <Field id="trade" label="Your business type" error={errors.trade?.message}><select id="trade" className={controlClass} defaultValue="" {...register("trade", { required: "Please select your business type" })}><option value="" disabled>Select your business type</option>{TRADES.map((trade) => <option key={trade} value={trade}>{trade}</option>)}</select></Field>
                 <div className="md:col-span-2"><Field id="message" label="Project details" error={errors.message?.message}><textarea id="message" rows={4} placeholder="Project details" className={`${controlClass} resize-none`} {...register("message", { required: "Please add a short message" })} /></Field></div>
                 {status === "error" ? <div role="alert" className="border border-primary p-4 text-xs leading-6 text-primary md:col-span-2"><p>Your message could not be sent. {detail}</p><p className="mt-2">Please email us directly at <a href="mailto:hello@buildrweb.com" className="underline">hello@buildrweb.com</a>.</p></div> : null}
-                <Button data-submit type="submit" disabled={status === "loading"} className="button-primary h-auto rounded-none shadow-none whitespace-normal md:col-span-2">{status === "loading" ? <>Sending <Loader2 size={15} className="animate-spin" /></> : <>Send inquiry <ArrowUpRight size={15} /></>}</Button>
+                <Button data-submit type="submit" disabled={status === "loading"} className="button-primary h-auto rounded-none shadow-none whitespace-normal md:col-span-2">{status === "loading" ? <>Sending <Loader2 size={15} className="animate-spin" /></> : <>Get my free estimate <ArrowUpRight size={15} /></>}</Button>
               </form>
             )}
           </div>

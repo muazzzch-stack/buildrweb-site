@@ -8,7 +8,7 @@ const NAV = [
   { label: "Our Work", href: "/#work" },
   { label: "Automations", href: "/#automations" },
   { label: "Why Us", href: "/#why" },
-  { label: "Pricing", href: "/#pricing" }, { label: "Process", href: "/#process" },
+  { label: "Process", href: "/#process" },
   { label: "Contact", href: "/#contact" },
 ];
 
@@ -48,7 +48,7 @@ export function Navbar() {
 
         <div className="flex shrink-0 items-center gap-3">
           <div className="hidden lg:block">
-            <a href="/#contact" data-cursor="link" className="button-primary min-h-10 px-5">Start a project</a>
+            <a href="/#contact" data-cursor="link" className="button-primary min-h-10 px-5">Free estimate</a>
           </div>
           <button type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen((value) => !value)} className="relative z-[10002] grid h-11 w-11 place-items-center border border-border bg-background/70 text-foreground lg:hidden">
             <span className={`absolute h-px w-5 bg-current transition-transform duration-300 ${open ? "rotate-45" : "-translate-y-1.5"}`} />

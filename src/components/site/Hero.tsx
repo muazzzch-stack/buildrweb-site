@@ -38,7 +38,7 @@ export function Hero() {
             </h1>
             <p className="hero-fade mt-7 max-w-2xl text-lg leading-8 text-muted-foreground md:text-xl" style={{ animationDelay: ".55s" }}><strong className="font-semibold text-foreground">Turn missed calls into booked jobs.</strong> Fast websites and a 24/7 AI receptionist for US plumbers, roofers and electricians.</p>
           </div>
-          <div className="hero-fade mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: ".65s" }}><MagneticLink href="#contact">Get started <ArrowUpRight size={15} /></MagneticLink><MagneticLink href="#automations" variant="ghost">See the demos</MagneticLink></div>
+          <div className="hero-fade mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: ".65s" }}><MagneticLink href="#contact">Get free estimate <ArrowUpRight size={15} /></MagneticLink><MagneticLink href="#automations" variant="ghost">See the demos</MagneticLink></div>
         </div>
 
         <div className="hero-fade mt-16 grid gap-8 border-t border-border pt-6 md:grid-cols-[1fr_auto] md:items-end" style={{ animationDelay: ".65s" }}>

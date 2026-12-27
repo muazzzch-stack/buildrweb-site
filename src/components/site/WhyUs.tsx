@@ -22,7 +22,7 @@ export function WhyUs() {
   return (
     <section ref={ref} id="why" className="section-y">
       <div className="container-x">
-        <SectionIntro index="04 / 08" label="The difference" variant="wipe" title={[{ text: "More than a website." }, { text: "A connected system.", tone: "stroke" }]} />
+        <SectionIntro index="04 / 07" label="The difference" variant="wipe" title={[{ text: "More than a website." }, { text: "A connected system.", tone: "stroke" }]} />
         <div className="mt-20 grid gap-16 lg:grid-cols-[.85fr_1.15fr]">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <blockquote className="font-display text-[clamp(1.8rem,4vw,3.75rem)] uppercase leading-[1.04]">“We connect your website, AI receptionist and automations into one system, so more calls turn into booked jobs.”</blockquote>
