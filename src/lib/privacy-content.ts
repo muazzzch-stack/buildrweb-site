@@ -7,7 +7,7 @@ export type PrivacySection = {
   closing?: string[];
 };
 
-export const LAST_UPDATED = "December 27, 2026";
+export const LAST_UPDATED = "December 28, 2026";
 
 export const SECTIONS: PrivacySection[] = [
   {
@@ -329,13 +329,6 @@ export const SECTIONS: PrivacySection[] = [
     title: "Data Breaches",
     paragraphs: [
       "We keep a record of security incidents involving personal information. If a breach affects information we control, we will notify affected people and any authority as the law requires. If it affects a client's data, we will tell the client without undue delay, so it can meet its own duties.",
-    ],
-  },
-  {
-    title: "Visitors From the UK and Europe",
-    paragraphs: [
-      "We now focus on US businesses. If you are in the UK or the European Economic Area and we hold information about you, you still have your rights under UK GDPR or EU GDPR, including access, correction, deletion and objection. We rely on contract, legal duty, consent or our legitimate interest in running our business.",
-      "Email hello@buildrweb.com. You can also complain to your data protection authority. In the UK that is the Information Commissioner's Office at https://ico.org.uk/make-a-complaint.",
     ],
   },
   {
