@@ -20,7 +20,7 @@ export const POSTS: Post[] = [
     blocks: [
       { p: ["If you run a small plumbing company, you cannot always pick up. Voicemail is easy to hang up on. The two common fixes are a live answering service and an AI receptionist."] },
       { h2: "Live answering service", p: ["A person answers in your company name, takes a message and passes it on. Plans are usually priced by the minute or by the call."], list: ["A real person, which some callers prefer.", "Better at unusual or upset callers.", "Cost rises with call volume."] },
-      { h2: "AI receptionist", p: ["Software answers, says it is an AI, asks your questions and sends you the details. Ours costs $99 a month with 200 minutes included, then $0.35 per extra minute, on top of the website plan."], list: ["Answers at any hour.", "Asks the same questions every time.", "Can mishear names or addresses, so key details should be repeated back."] },
+      { h2: "AI receptionist", p: ["Software answers, says it is an AI, asks your questions and sends you the details."], list: ["Answers at any hour.", "Asks the same questions every time.", "Can mishear names or addresses, so key details should be repeated back."] },
       { h2: "Which should you pick?", p: ["If many of your callers need a calm human, choose a live service. If most calls are simple job requests and you mainly need the details captured, an AI receptionist is worth trying. In both cases, tell callers if calls are recorded. Some states require everyone on the call to agree."] },
     ],
   },
@@ -41,14 +41,14 @@ export const POSTS: Post[] = [
   {
     slug: "how-much-does-a-roofing-website-cost",
     title: "How Much Does a Roofing Company Website Cost?",
-    description: "What a small US roofing company should ask before paying for a website: the usual options, our prices and the ongoing costs people forget.",
+    description: "What a small US roofing company should ask before paying for a website: the usual options and the ongoing costs people forget.",
     date: "2026-12-27",
     read: "3 min read",
     cta: { text: "See websites for roofers", href: "/websites-for-roofers" },
     blocks: [
       { p: ["Prices vary a lot, and it is not always clear what you are paying for. Here is a plain guide."] },
       { h2: "The three usual routes", p: ["Ask for a written price with any of them."], list: ["Website builders: low monthly fee, but you do the writing, photos and setup yourself.", "Freelancers and small studios: price depends on design and number of pages.", "Larger agencies: often a higher monthly commitment than a small roofer needs."] },
-      { h2: "What we charge", p: ["BuildrWeb charges $799 once for setup and $49 a month for hosting, maintenance and small changes. An AI receptionist is $99 a month extra with 200 minutes included, then $0.35 per extra minute."] },
+      { h2: "Getting a price from us", p: ["Tell us what you need and we will send you a free estimate. Ask us the same questions below that you would ask anyone else."] },
       { h2: "Costs people forget", p: ["Ask about these before you agree to anything:"], list: ["Domain renewal.", "Whether edits cost extra.", "Whether the site is built for local search.", "Whether you can take your site elsewhere if you leave.", "Page speed, since a slow site loses visitors."] },
     ],
   },
