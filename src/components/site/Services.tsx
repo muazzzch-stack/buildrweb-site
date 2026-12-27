@@ -3,6 +3,7 @@ import { Gauge, Workflow, PhoneCall, Code2, PanelsTopLeft } from "lucide-react";
 import { gsap, EASE_OUT, useScrollFx } from "@/lib/motion";
 import { SectionIntro } from "./primitives";
 import { TRADES } from "@/lib/trades";
+import { POSTS } from "@/lib/posts";
 
 const SERVICES = [
   { n: "01", Icon: PanelsTopLeft, title: "WordPress Websites", body: "Fast, SEO-ready websites that are easy to edit. Keep your pages current and turn visitors into estimate requests.", tag: "Easy to edit" },
@@ -40,13 +41,20 @@ export function Services() {
             </article>
           ))}
         </div>
-        <p className="mt-8 font-mono text-[11px] uppercase tracking-[.12em] text-muted-foreground">
-          Built for:{" "}
-          {TRADES.map((t, i) => (
-            <span key={t.slug}>{i > 0 ? ", " : ""}<a href={`/${t.slug}`} className="text-primary hover:underline">{t.plural}</a></span>
-          ))}
-          , and many others.
-        </p>
+        <nav aria-label="Websites by trade" className="mt-10">
+          <p className="font-mono text-[11px] uppercase tracking-[.12em] text-muted-foreground">Websites by trade</p>
+          <ul className="mt-4 flex flex-wrap gap-3">
+            {TRADES.map((t) => (
+              <li key={t.slug}><a href={`/${t.slug}`} className="inline-block border border-border px-4 py-2 font-mono text-[11px] uppercase tracking-[.08em] text-primary hover:border-primary">Websites for {t.plural}</a></li>
+            ))}
+          </ul>
+        </nav>
+        <nav aria-label="Latest articles" className="mt-10">
+          <p className="font-mono text-[11px] uppercase tracking-[.12em] text-muted-foreground"><a href="/blog" className="hover:text-primary">From the blog</a></p>
+          <ul className="mt-4 space-y-2">
+            {POSTS.map((p) => <li key={p.slug}><a href={`/blog/${p.slug}`} className="text-sm text-muted-foreground underline-offset-4 hover:text-primary hover:underline">{p.title}</a></li>)}
+          </ul>
+        </nav>
       </div>
     </section>
   );

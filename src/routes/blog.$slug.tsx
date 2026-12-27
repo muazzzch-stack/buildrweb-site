@@ -76,6 +76,9 @@ function PostPage() {
               </section>
             ))}
           </div>
+          {post.source ? (
+            <p className="mt-10 text-sm leading-6 text-muted-foreground">Source: <a href={post.source.href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">{post.source.text}</a></p>
+          ) : null}
           <div className="mt-16 border border-border p-8">
             <p className="font-display text-2xl uppercase">Want a site that gets found?</p>
             <p className="mt-3 text-sm leading-6 text-muted-foreground">BuildrWeb builds fast local websites, AI receptionists and automations for US contractors.</p>

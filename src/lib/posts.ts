@@ -7,6 +7,7 @@ export type Post = {
   read: string;
   blocks: Block[];
   cta: { text: string; href: string };
+  source?: { text: string; href: string };
 };
 
 export const POSTS: Post[] = [
@@ -59,6 +60,7 @@ export const POSTS: Post[] = [
     date: "2026-12-27",
     read: "3 min read",
     cta: { text: "Get a website that works with it", href: "/#contact" },
+    source: { text: "Google's guide to improving your local ranking", href: "https://support.google.com/business/answer/7091?hl=en" },
     blocks: [
       { p: ["When someone searches for \"electrician near me\", Google often shows a map with a few local businesses first. Those listings come from Google Business Profiles. A complete profile is one of the most useful free things a contractor can do."] },
       { h2: "The checklist", p: ["Work through these in order."], list: ["Claim or create your profile at business.google.com and verify it.", "Choose the right main category, such as Plumber, Electrician or Roofing contractor.", "Add every service you offer, with a short description.", "Set your service area to the cities you actually cover.", "Add your phone number and website.", "Add accurate hours, including emergency availability if you offer it.", "Upload real photos of your work, truck and team.", "Ask customers for honest reviews and reply to every one politely."] },

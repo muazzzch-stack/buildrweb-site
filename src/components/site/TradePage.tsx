@@ -2,6 +2,7 @@ import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
 import { BackToTop, CustomCursor, ScrollProgress, SmoothScroll } from "@/components/site/Chrome";
 import { TRADES, type Trade } from "@/lib/trades";
+import { POSTS } from "@/lib/posts";
 
 const OG = "https://buildrweb.com/og-image.jpg";
 
@@ -55,6 +56,7 @@ export function tradeHead(trade: Trade) {
 
 export function TradePage({ trade }: { trade: Trade }) {
   const others = TRADES.filter((t) => t.slug !== trade.slug);
+  const related = POSTS.filter((p) => p.cta.href === `/${trade.slug}`);
   return (
     <>
       <SmoothScroll />
@@ -66,7 +68,7 @@ export function TradePage({ trade }: { trade: Trade }) {
         <div className="container-x relative">
           <p className="label-eyebrow">US contractors / Websites</p>
           <h1 className="mt-8 font-display text-[clamp(2.1rem,9vw,8rem)] uppercase leading-[.9]">
-            {trade.h1[0]}<br /><span className="text-stroke">{trade.h1[1]}</span>
+            {trade.h1[0]}{" "}<br /><span className="text-stroke">{trade.h1[1]}</span>
           </h1>
           <p className="mt-10 max-w-2xl text-base leading-7 text-muted-foreground">{trade.intro}</p>
           <div className="mt-10 flex flex-wrap gap-3">
@@ -124,6 +126,15 @@ export function TradePage({ trade }: { trade: Trade }) {
               ))}
             </div>
           </section>
+
+          {related.length ? (
+            <nav aria-label="Related articles" className="mt-20">
+              <p className="label-eyebrow">Related reading</p>
+              <ul className="mt-6 space-y-3">
+                {related.map((p) => <li key={p.slug}><a href={`/blog/${p.slug}`} className="text-base text-muted-foreground underline underline-offset-4 hover:text-primary">{p.title}</a></li>)}
+              </ul>
+            </nav>
+          ) : null}
 
           <section className="mt-28 border border-border p-8 md:p-12">
             <h2 className="font-display text-3xl uppercase leading-tight md:text-5xl">Ready for more {trade.singular} jobs?</h2>

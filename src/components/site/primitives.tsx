@@ -15,7 +15,9 @@ export function SplitTitle({ lines }: { lines: TitleLine[] }) {
   return (
     <>
       {lines.map((line, lineIndex) => (
-        <span key={lineIndex} className="block">
+        <Fragment key={lineIndex}>
+        {lineIndex > 0 ? " " : null}
+        <span className="block">
           {line.text.split(" ").map((word, wordIndex) => (
             <Fragment key={`${word}-${wordIndex}`}>
               {wordIndex > 0 ? " " : null}
@@ -25,6 +27,7 @@ export function SplitTitle({ lines }: { lines: TitleLine[] }) {
             </Fragment>
           ))}
         </span>
+        </Fragment>
       ))}
     </>
   );

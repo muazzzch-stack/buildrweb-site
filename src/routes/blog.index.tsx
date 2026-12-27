@@ -36,7 +36,7 @@ function BlogIndex() {
         <div className="grid-field absolute inset-0 opacity-20" aria-hidden />
         <div className="container-x relative">
           <p className="label-eyebrow">Blog</p>
-          <h1 className="mt-8 font-display text-[clamp(2.8rem,9vw,8rem)] uppercase leading-[.9]">Advice for<br /><span className="text-stroke">contractors.</span></h1>
+          <h1 className="mt-8 font-display text-[clamp(2.8rem,9vw,8rem)] uppercase leading-[.9]">Advice for <br /><span className="text-stroke">contractors.</span></h1>
           <p className="mt-10 max-w-2xl text-base leading-7 text-muted-foreground">{DESCRIPTION}</p>
           <ul className="mt-16 border-t border-border">
             {POSTS.map((post) => (

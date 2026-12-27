@@ -31,7 +31,7 @@ export function Stats() {
             <span aria-hidden data-stat-line className="absolute inset-x-0 top-0 h-px bg-primary/60" />
             <span className="absolute top-4 right-4 font-mono text-[9px] text-faint">0{index + 1}</span>
             <p className="font-display text-[clamp(3.5rem,7vw,6rem)] leading-none text-primary"><Value {...stat} active={inView} /></p>
-            <h2 className="mt-5 font-display text-sm uppercase">{stat.label}</h2>
+            <p className="mt-5 font-display text-sm uppercase">{stat.label}</p>
             <p className="mt-2 text-xs text-faint">{stat.note}</p>
           </article>
         ))}

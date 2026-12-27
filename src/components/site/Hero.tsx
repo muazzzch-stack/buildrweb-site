@@ -33,7 +33,7 @@ export function Hero() {
           <div>
             <p className="hero-fade label-eyebrow" style={{ animationDelay: ".5s" }}>For US contractors and local services</p>
             <h1 className="display-xl mt-8">
-              <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block max-[480px]:text-[34px] min-[481px]:text-[clamp(2.4rem,5.3vw,5rem)]" style={{ animationDelay: ".35s" }}>Contractor Websites</span></span>
+              <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block max-[480px]:text-[34px] min-[481px]:text-[clamp(2.4rem,5.3vw,5rem)]" style={{ animationDelay: ".35s" }}>Contractor Websites</span></span>{" "}
               <span className="block overflow-hidden pb-[.08em]"><span className="hero-rise block text-primary max-[480px]:text-[34px] min-[481px]:text-[clamp(2.4rem,5.3vw,5rem)]" style={{ animationDelay: ".45s" }}>&amp; AI Receptionists.</span></span>
             </h1>
             <p className="hero-fade mt-7 max-w-2xl text-lg leading-8 text-muted-foreground md:text-xl" style={{ animationDelay: ".55s" }}><strong className="font-semibold text-foreground">Turn missed calls into booked jobs.</strong> Fast websites and a 24/7 AI receptionist for US plumbers, roofers and electricians.</p>

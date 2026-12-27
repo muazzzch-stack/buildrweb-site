@@ -4,12 +4,12 @@ import { Footer } from "@/components/site/Footer";
 import { BackToTop, CustomCursor, ScrollProgress, SmoothScroll } from "@/components/site/Chrome";
 import { LAST_UPDATED, SECTIONS } from "@/lib/privacy-content";
 
-const DESCRIPTION = "How BuildrWeb handles personal data for websites, AI voice agents and automations: what we collect, the apps we use, the access we request, retention, transfers and your US privacy rights.";
+const DESCRIPTION = "How BuildrWeb handles personal data for websites, AI voice agents and automations, including what we collect and your US privacy rights.";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy | BuildrWeb: Websites, AI Voice Agents & Automations" },
+      { title: "Privacy Policy | BuildrWeb" },
       { name: "description", content: DESCRIPTION },
       { property: "og:title", content: "Privacy Policy | BuildrWeb" },
       { property: "og:description", content: DESCRIPTION },
@@ -39,7 +39,7 @@ function PrivacyPage() {
         <div className="container-x relative">
           <p className="label-eyebrow">Legal / Privacy</p>
           <h1 className="swap-in mt-8 font-display text-[clamp(3.4rem,11vw,10rem)] uppercase leading-[.86]">
-            Privacy<br /><span className="text-stroke">policy.</span>
+            Privacy <br /><span className="text-stroke">policy.</span>
           </h1>
           <div className="mt-12 grid gap-8 border-t border-border pt-6 md:grid-cols-[1fr_auto]">
             <p className="max-w-xl text-base leading-7 text-muted-foreground">
